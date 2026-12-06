@@ -1,0 +1,4083 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apnawork — Daily Wage Construction Jobs (₹500–₹1000+)</title>
+  <style>
+:root {
+  --bg: #f7f4ef;
+  --surface: #ffffff;
+  --surface-alt: #fdf9f3;
+  --text: #1c1917;
+  --text-muted: #57534e;
+  --border: #e7e0d6;
+  --primary: #d9531e;
+  --primary-hover: #b84214;
+  --primary-soft: #fff1eb;
+  --emerald: #0f766e;
+  --emerald-bg: #e6f6f4;
+  --amber: #b45309;
+  --amber-bg: #fef3c7;
+  --radius: 14px;
+  --shadow: 0 2px 10px rgba(28, 25, 23, 0.06);
+  --shadow-lg: 0 12px 32px rgba(28, 25, 23, 0.14);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", "Noto Sans Tamil", "Noto Sans Bengali", "Noto Sans Telugu", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Header & Language Bar */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--primary-soft);
+  border: 1px solid #f7cbb8;
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+}
+
+.brand-name {
+  font-size: 1.2rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.brand-tagline {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.topbar-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.lang-bar {
+  background: #faf6f0;
+  border-top: 1px solid var(--border);
+  padding: 8px 0;
+}
+
+.lang-bar-inner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.lang-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.lang-pills {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.lang-pill {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.lang-pill:hover {
+  border-color: var(--primary);
+}
+
+.lang-pill.active {
+  background: var(--text);
+  color: #ffffff;
+  border-color: var(--text);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.15s ease, transform 0.1s ease, border-color 0.15s ease;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn-sm {
+  padding: 8px 12px;
+  font-size: 0.88rem;
+}
+
+.btn-lg {
+  padding: 13px 22px;
+  font-size: 1rem;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background: var(--primary-hover);
+}
+
+.btn-outline {
+  background: var(--surface);
+  border-color: var(--border);
+  color: var(--text);
+}
+
+.btn-outline:hover {
+  border-color: var(--text-muted);
+  background: var(--surface-alt);
+}
+
+.btn-emerald {
+  background: var(--emerald);
+  color: #ffffff;
+}
+
+.btn-emerald:hover {
+  background: #0d625b;
+}
+
+.btn-voice {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.btn-voice:hover {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+
+/* Main Content */
+.main-content {
+  padding-top: 20px;
+  padding-bottom: 56px;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, #292524 0%, #44403c 100%);
+  color: #ffffff;
+  border-radius: 18px;
+  padding: 22px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  box-shadow: var(--shadow);
+  margin-bottom: 18px;
+}
+
+.hero-badges {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.hero-pill {
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.hero h1 {
+  margin: 0 0 8px 0;
+  font-size: clamp(1.3rem, 2.4vw, 1.85rem);
+  line-height: 1.25;
+}
+
+.hero p {
+  margin: 0;
+  color: #e7e5e4;
+  font-size: 0.96rem;
+  max-width: 720px;
+}
+
+.btn-voice-hero {
+  background: #ffffff;
+  color: var(--text);
+  border: none;
+  border-radius: 14px;
+  padding: 14px 18px;
+  font-size: 0.95rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.btn-voice-hero:hover {
+  background: var(--primary-soft);
+}
+
+/* Primary Tabs */
+.main-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.tab-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 10px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.tab-btn:hover {
+  border-color: var(--primary);
+}
+
+.tab-btn.active {
+  background: var(--primary);
+  color: #ffffff;
+  border-color: var(--primary);
+  box-shadow: 0 4px 12px rgba(217, 83, 30, 0.25);
+}
+
+/* Filter Card */
+.filter-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: var(--shadow);
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.search-row {
+  display: grid;
+  grid-template-columns: 1fr 200px;
+  gap: 10px;
+}
+
+.search-input-wrap {
+  position: relative;
+}
+
+.search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.search-input-wrap .input {
+  padding-left: 38px;
+}
+
+.input,
+.select,
+.textarea {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  font-size: 0.96rem;
+  font-family: inherit;
+  background: var(--surface);
+  color: var(--text);
+}
+
+.input:focus,
+.select:focus,
+.textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(217, 83, 30, 0.15);
+}
+
+.wage-filters,
+.trade-chips {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.chip {
+  border: 1.5px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--text);
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.15s ease;
+}
+
+.chip:hover {
+  border-color: var(--primary);
+}
+
+.chip.active {
+  background: var(--text);
+  color: #ffffff;
+  border-color: var(--text);
+}
+
+/* Jobs Grid */
+.jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+  gap: 16px;
+}
+
+.job-card {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.job-card:hover {
+  border-color: #d6c8b6;
+  transform: translateY(-2px);
+}
+
+.job-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.job-trade-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--primary-soft);
+  color: var(--primary-hover);
+  border: 1px solid #f7cbb8;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.wage-badge {
+  background: var(--emerald-bg);
+  color: var(--emerald);
+  border: 1px solid #a7dcd6;
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-weight: 800;
+  font-size: 1.08rem;
+  white-space: nowrap;
+}
+
+.job-title {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.job-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.job-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.start-tag {
+  background: var(--amber-bg);
+  color: var(--amber);
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.verified-tag {
+  color: var(--emerald);
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+
+.job-desc {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.perks-row {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.perk-pill {
+  background: #f5f5f4;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 3px 8px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.job-actions {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.job-actions .btn-apply {
+  flex: 1;
+  min-width: 140px;
+}
+
+/* Forms */
+.form-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px;
+  box-shadow: var(--shadow);
+}
+
+.form-card-header h2 {
+  margin: 0 0 6px 0;
+}
+
+.form-card-header p {
+  margin: 0 0 18px 0;
+  color: var(--text-muted);
+}
+
+.stack-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.form-grid.three-col {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.field label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.preset-row {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.preset-btn {
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  border-radius: 8px;
+  padding: 5px 10px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.preset-btn:hover {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+
+.perks-checkboxes {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.perk-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-alt);
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Workers Directory */
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.section-header h2 {
+  margin: 0 0 4px 0;
+}
+
+.section-header p {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.workers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 14px;
+}
+
+.worker-card {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Applications / My Work */
+.lookup-row {
+  display: flex;
+  gap: 10px;
+  max-width: 520px;
+  margin-bottom: 18px;
+}
+
+.apps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.app-card {
+  border: 1.5px solid var(--border);
+  background: var(--surface-alt);
+  border-radius: 12px;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.status-pill {
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.status-applied {
+  background: var(--amber-bg);
+  color: var(--amber);
+}
+
+.status-hired,
+.status-completed {
+  background: var(--emerald-bg);
+  color: var(--emerald);
+}
+
+.status-declined {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  background: var(--surface);
+  border: 1.5px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 40px 20px;
+}
+
+.empty-icon {
+  font-size: 40px;
+  margin-bottom: 8px;
+}
+
+/* Modals */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+
+.modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(28, 25, 23, 0.55);
+}
+
+.modal-dialog {
+  position: relative;
+  background: var(--surface);
+  border-radius: 18px;
+  width: 100%;
+  max-width: 520px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 20px 22px;
+  box-shadow: var(--shadow-lg);
+}
+
+.modal-dialog.modal-lg {
+  max-width: 660px;
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.modal-header h3 {
+  margin: 0;
+}
+
+.modal-subtitle {
+  margin: 0 0 14px 0;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.modal-close {
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.modal-summary {
+  background: var(--primary-soft);
+  border: 1px solid #f7cbb8;
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-bottom: 14px;
+  font-size: 0.92rem;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.btn-danger {
+  background: #b91c1c;
+  color: #ffffff;
+}
+
+.btn-danger:hover {
+  background: #991b1b;
+}
+
+.btn-danger-outline {
+  background: var(--surface);
+  border-color: #fecaca;
+  color: #b91c1c;
+}
+
+.btn-danger-outline:hover {
+  background: #fef2f2;
+  border-color: #ef4444;
+}
+
+/* Rapido/Uber-style Live Worker Availability */
+.worker-status-bar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.count-pill {
+  background: rgba(28, 25, 23, 0.08);
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.chip.active .count-pill {
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+
+.dot-live,
+.dot-busy {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.dot-live {
+  background: #10b981;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.22);
+}
+
+.dot-busy {
+  background: #d97706;
+}
+
+.worker-card.is-busy {
+  background: #fcfaf7;
+  border-color: #eadfce;
+}
+
+.availability-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  flex-wrap: wrap;
+}
+
+.availability-banner.is-available {
+  background: var(--emerald-bg);
+  color: var(--emerald);
+  border: 1px solid #a7dcd6;
+}
+
+.availability-banner.is-busy {
+  background: var(--amber-bg);
+  color: var(--amber);
+  border: 1px solid #fde68a;
+}
+
+.busy-next-line {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #92400e;
+  background: #fffbeb;
+  border: 1px dashed #f59e0b;
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+
+.busy-picker-box {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px;
+}
+
+/* Role / Login Perspective Bar & Modal */
+.role-bar {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  box-shadow: var(--shadow);
+}
+
+.role-bar.role-worker {
+  border-color: #99d5cf;
+  background: #f3fbfa;
+}
+
+.role-bar.role-customer {
+  border-color: #f7cbb8;
+  background: #fff9f6;
+}
+
+.role-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.role-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.role-choice-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.role-choice-card {
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  padding: 12px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: var(--surface-alt);
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.role-choice-card input {
+  display: none;
+}
+
+.role-choice-card.selected {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+
+.role-choice-icon {
+  font-size: 24px;
+}
+
+.owner-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: #e0f2fe;
+  color: #0369a1;
+  border: 1px solid #bae6fd;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.readonly-note {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+/* Toast */
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 200;
+  background: var(--text);
+  color: #ffffff;
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-weight: 700;
+  box-shadow: var(--shadow-lg);
+  max-width: 360px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .main-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .search-row,
+  .form-grid,
+  .form-grid.three-col {
+    grid-template-columns: 1fr;
+  }
+
+  .lookup-row {
+    flex-direction: column;
+  }
+}
+
+</style>
+</head>
+<body>
+  <!-- Sticky Accessible Top Header -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">🧱</div>
+        <div>
+          <div class="brand-name" id="brandName">Apnawork</div>
+          <div class="brand-tagline" id="brandTagline">Daily Wage Construction Jobs • ₹500–₹1000/day</div>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button type="button" class="btn btn-outline btn-sm" id="btnAuthTop">
+          <span aria-hidden="true">👤</span>
+          <span data-i18n="btnLoginRole">Login: Worker / Customer</span>
+        </button>
+        <button type="button" class="btn btn-outline btn-sm" id="btnRegisterTop">
+          <span aria-hidden="true">🪪</span>
+          <span data-i18n="btnRegisterWorker">Register My Card</span>
+        </button>
+        <button type="button" class="btn btn-primary btn-sm" id="btnPostJobTop">
+          <span data-i18n="btnPostJobQuick">+ Post a Job</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Prominent 1-Tap Language Bar -->
+    <div class="lang-bar">
+      <div class="container lang-bar-inner">
+        <span class="lang-label" data-i18n="languageLabel">Language / भाषा</span>
+        <div class="lang-pills" id="langPills" role="group" aria-label="Language selector"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Hero Banner -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-body">
+        <div class="hero-badges">
+          <span class="hero-pill">✅ <span data-i18n="statVerified">Verified Sites</span></span>
+          <span class="hero-pill">💵 <span data-i18n="statSameDay">Same-Day Payment</span></span>
+          <span class="hero-pill">🤝 <span data-i18n="statNoFee">Zero Commission</span></span>
+        </div>
+        <h1 id="heroTitle" data-i18n="heroTitle">Find Daily Construction Work Today — ₹500 to ₹1000+ Dehadi</h1>
+        <p id="heroSubtitle" data-i18n="heroSubtitle">
+          Direct jobs for Masons, Helpers, Painters, Plumbers & Carpenters. Zero commission. Same-day cash or UPI payment.
+        </p>
+      </div>
+      <div class="hero-voice">
+        <button type="button" class="btn-voice-hero" id="btnSpeakHero">
+          <span class="voice-icon" aria-hidden="true">🔊</span>
+          <span data-i18n="listenHelp">Listen</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Role & Perspective Switcher Bar -->
+    <section class="role-bar" id="roleBar" aria-label="Account mode"></section>
+
+    <!-- Primary Navigation Tabs -->
+    <nav class="main-tabs" role="tablist" aria-label="Primary sections">
+      <button type="button" class="tab-btn active" data-tab="find-work" role="tab" aria-selected="true">
+        <span>🔍</span>
+        <span data-i18n="tabFindWork">Find Work</span>
+      </button>
+      <button type="button" class="tab-btn" data-tab="hire-workers" role="tab" aria-selected="false">
+        <span>📝</span>
+        <span data-i18n="tabHireWorkers">Post Job / Hire</span>
+      </button>
+      <button type="button" class="tab-btn" data-tab="workers-list" role="tab" aria-selected="false">
+        <span>👷</span>
+        <span data-i18n="tabWorkersList">Available Workers</span>
+      </button>
+      <button type="button" class="tab-btn" data-tab="my-work" role="tab" aria-selected="false">
+        <span>📋</span>
+        <span data-i18n="tabMyWork">My Applications</span>
+      </button>
+    </nav>
+
+    <!-- TAB 1: FIND WORK -->
+    <section id="tab-find-work" class="tab-panel active">
+      <!-- Search + City + Wage Filters -->
+      <div class="filter-card">
+        <div class="search-row">
+          <div class="search-input-wrap">
+            <span class="search-icon" aria-hidden="true">🔎</span>
+            <input
+              type="search"
+              id="searchInput"
+              class="input"
+              placeholder="Search mason, plaster, Andheri, Pune..."
+              aria-label="Search jobs"
+            />
+          </div>
+          <select id="cityFilter" class="select" aria-label="Filter by city">
+            <option value="all" data-i18n="filterAllCities">All Cities</option>
+          </select>
+        </div>
+
+        <!-- Wage Range Pills -->
+        <div class="wage-filters" id="wageFilters" role="group" aria-label="Daily wage filter">
+          <button type="button" class="chip active" data-min="" data-max="" data-i18n="wageAll">All Wages</button>
+          <button type="button" class="chip" data-min="500" data-max="650" data-i18n="wage500_650">₹500 – ₹650</button>
+          <button type="button" class="chip" data-min="650" data-max="850" data-i18n="wage650_850">₹650 – ₹850</button>
+          <button type="button" class="chip" data-min="850" data-max="5000" data-i18n="wage850_1000">₹850 – ₹1000+</button>
+        </div>
+
+        <!-- Trade / Skill Chips -->
+        <div class="trade-chips" id="tradeChips" role="group" aria-label="Filter by trade"></div>
+      </div>
+
+      <!-- Jobs Grid -->
+      <div id="jobsGrid" class="jobs-grid" aria-live="polite"></div>
+
+      <!-- Empty State -->
+      <div id="jobsEmpty" class="empty-state hidden">
+        <div class="empty-icon">🧱</div>
+        <h3 data-i18n="emptyJobsTitle">No jobs match this filter</h3>
+        <p data-i18n="emptyJobsDesc">Try choosing 'All Work' or 'All Wages' to see more daily-wage jobs.</p>
+        <button type="button" class="btn btn-primary" id="btnResetFilters" data-i18n="resetFilters">Show All Jobs</button>
+      </div>
+    </section>
+
+    <!-- TAB 2: POST JOB / HIRE -->
+    <section id="tab-hire-workers" class="tab-panel hidden">
+      <div class="form-card">
+        <div class="form-card-header">
+          <h2 data-i18n="postJobTitle">Post a Daily Wage Construction Job</h2>
+          <p data-i18n="postJobDesc">Hire Masons, Helpers & Skilled Workers directly with daily vetan.</p>
+        </div>
+
+        <form id="postJobForm" class="stack-form">
+          <div class="form-grid">
+            <div class="field">
+              <label for="jobTrade" data-i18n="labelTrade">Worker Type Needed</label>
+              <select id="jobTrade" name="trade" class="select" required></select>
+            </div>
+            <div class="field">
+              <label for="jobTitle" data-i18n="labelJobTitle">Work Description / Title</label>
+              <input type="text" id="jobTitle" name="title" class="input" required />
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="field">
+              <label for="jobWage" data-i18n="labelDailyWage">Daily Wage / Dehadi (₹)</label>
+              <input type="number" id="jobWage" name="daily_wage" class="input" min="300" max="5000" step="50" value="800" required />
+              <div class="preset-row" aria-label="Quick wage presets">
+                <button type="button" class="preset-btn" data-wage="550">₹550</button>
+                <button type="button" class="preset-btn" data-wage="700">₹700</button>
+                <button type="button" class="preset-btn" data-wage="850">₹850</button>
+                <button type="button" class="preset-btn" data-wage="1000">₹1000</button>
+              </div>
+            </div>
+            <div class="field">
+              <label for="jobWorkersCount" data-i18n="labelWorkersCount">How many workers?</label>
+              <input type="number" id="jobWorkersCount" name="workers_needed" class="input" min="1" max="50" value="2" required />
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="field">
+              <label for="jobCity" data-i18n="labelCity">City</label>
+              <input type="text" id="jobCity" name="city" class="input" value="Pune" required />
+            </div>
+            <div class="field">
+              <label for="jobLocation" data-i18n="labelLocation">Site Area / Landmark</label>
+              <input type="text" id="jobLocation" name="location" class="input" required />
+            </div>
+          </div>
+
+          <div class="form-grid three-col">
+            <div class="field">
+              <label for="jobShift" data-i18n="labelShift">Work Timing</label>
+              <input type="text" id="jobShift" name="shift_time" class="input" value="8:00 AM - 5:00 PM" required />
+            </div>
+            <div class="field">
+              <label for="jobStartWhen" data-i18n="labelStartWhen">When does work start?</label>
+              <select id="jobStartWhen" name="start_when" class="select">
+                <option value="today" data-i18n="startToday">Starts Today</option>
+                <option value="tomorrow" data-i18n="startTomorrow">Starts Tomorrow</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="jobPayment" data-i18n="labelPaymentMode">Payment Method</label>
+              <input type="text" id="jobPayment" name="payment_mode" class="input" value="Daily Cash / UPI" required />
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="field">
+              <label for="contractorName" data-i18n="labelContractorName">Your Name (Contractor / Owner)</label>
+              <input type="text" id="contractorName" name="contractor_name" class="input" required />
+            </div>
+            <div class="field">
+              <label for="contractorPhone" data-i18n="labelContractorPhone">Your 10-Digit Mobile</label>
+              <input type="tel" id="contractorPhone" name="contractor_phone" class="input" pattern="[0-9\s+\-]{10,15}" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label data-i18n="labelPerks">Site Facilities Provided</label>
+            <div class="perks-checkboxes" id="postJobPerks"></div>
+          </div>
+
+          <div class="field">
+            <label for="jobDescription" data-i18n="labelDetails">Work Details</label>
+            <textarea id="jobDescription" name="description" class="textarea" rows="2"></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-lg" data-i18n="btnPublishJob">Publish Job Now</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- TAB 3: AVAILABLE WORKERS -->
+    <section id="tab-workers-list" class="tab-panel hidden">
+      <div class="section-header">
+        <div>
+          <h2 data-i18n="availableWorkersTitle">Workers Ready for Work Today</h2>
+          <p data-i18n="availableWorkersDesc">Call any available Mason, Helper, or Technician directly.</p>
+        </div>
+        <button type="button" class="btn btn-primary" id="btnOpenWorkerModal">
+          <span>🪪</span>
+          <span data-i18n="btnRegisterWorker">Register My Card</span>
+        </button>
+      </div>
+
+      <div class="worker-status-bar" id="workerStatusFilters" role="group" aria-label="Filter workers by live availability">
+        <button type="button" class="chip active" data-worker-status="all">
+          <span>👷</span>
+          <span data-i18n="filterAllWorkers">All Workers</span>
+          <span class="count-pill" id="countWorkersAll">0</span>
+        </button>
+        <button type="button" class="chip" data-worker-status="available">
+          <span class="dot-live" aria-hidden="true"></span>
+          <span data-i18n="filterAvailableNow">Online / Available</span>
+          <span class="count-pill" id="countWorkersAvailable">0</span>
+        </button>
+        <button type="button" class="chip" data-worker-status="busy">
+          <span class="dot-busy" aria-hidden="true"></span>
+          <span data-i18n="filterBusyWorkers">Busy (Booked)</span>
+          <span class="count-pill" id="countWorkersBusy">0</span>
+        </button>
+      </div>
+
+      <div id="workersGrid" class="workers-grid"></div>
+      <div id="workersEmpty" class="empty-state hidden">
+        <div class="empty-icon">👷</div>
+        <h3 data-i18n="emptyWorkersTitle">No workers match this status</h3>
+        <p data-i18n="emptyWorkersDesc">Try switching to 'All Workers' or 'Online / Available'.</p>
+      </div>
+    </section>
+
+    <!-- TAB 4: MY APPLICATIONS -->
+    <section id="tab-my-work" class="tab-panel hidden">
+      <div class="form-card">
+        <div class="form-card-header">
+          <h2 data-i18n="myWorkTitle">My Applied Jobs & Daily Earnings</h2>
+          <p data-i18n="myWorkLookupLabel">Enter your 10-digit mobile number to view your applications</p>
+        </div>
+        <form id="lookupAppsForm" class="lookup-row">
+          <input type="tel" id="lookupPhone" class="input" placeholder="9876543210" required />
+          <button type="submit" class="btn btn-primary" data-i18n="btnFindMyApps">Check My Work</button>
+        </form>
+        <div id="myAppsList" class="apps-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL: 1-TAP APPLY -->
+  <div id="applyModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="applyModalTitle">
+    <div class="modal-backdrop" data-close-modal="applyModal"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="applyModalTitle" data-i18n="applyModalTitle">Apply for Daily Wage Job</h3>
+        <button type="button" class="modal-close" data-close-modal="applyModal" aria-label="Close">✕</button>
+      </div>
+      <div id="applyJobSummary" class="modal-summary"></div>
+      <form id="applyForm" class="stack-form">
+        <input type="hidden" id="applyJobId" />
+        <div class="field">
+          <label for="workerName" data-i18n="labelYourName">Your Full Name</label>
+          <input type="text" id="workerName" class="input" required />
+        </div>
+        <div class="field">
+          <label for="workerPhone" data-i18n="labelMobile">10-Digit Mobile Number</label>
+          <input type="tel" id="workerPhone" class="input" required />
+        </div>
+        <div class="form-grid">
+          <div class="field">
+            <label for="workerSkill" data-i18n="labelSkill">Your Main Work</label>
+            <select id="workerSkill" class="select"></select>
+          </div>
+          <div class="field">
+            <label for="workerExp" data-i18n="labelExperience">Experience (Years)</label>
+            <input type="number" id="workerExp" class="input" min="0" max="50" value="3" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="workerNote" data-i18n="labelNote">Short Note (Optional)</label>
+          <input type="text" id="workerNote" class="input" />
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg full-width" data-i18n="btnSubmitApplication">
+          Confirm Application
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: REGISTER WORKER CARD -->
+  <div id="workerModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="workerModalTitle">
+    <div class="modal-backdrop" data-close-modal="workerModal"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="workerModalTitle" data-i18n="registerWorkerTitle">Create Your Worker Card</h3>
+        <button type="button" class="modal-close" data-close-modal="workerModal" aria-label="Close">✕</button>
+      </div>
+      <p class="modal-subtitle" data-i18n="registerWorkerDesc">Let nearby contractors call you directly for ₹500–₹1000 daily jobs.</p>
+      <form id="registerWorkerForm" class="stack-form">
+        <div class="field">
+          <label for="regName" data-i18n="labelYourName">Your Full Name</label>
+          <input type="text" id="regName" class="input" required />
+        </div>
+        <div class="form-grid">
+          <div class="field">
+            <label for="regPhone" data-i18n="labelMobile">10-Digit Mobile Number</label>
+            <input type="tel" id="regPhone" class="input" required />
+          </div>
+          <div class="field">
+            <label for="regTrade" data-i18n="labelSkill">Your Main Work</label>
+            <select id="regTrade" class="select"></select>
+          </div>
+        </div>
+        <div class="form-grid">
+          <div class="field">
+            <label for="regWage" data-i18n="labelExpectedWage">Expected Daily Wage (₹)</label>
+            <input type="number" id="regWage" class="input" min="400" max="3000" step="50" value="800" required />
+          </div>
+          <div class="field">
+            <label for="regExp" data-i18n="labelExperience">Experience (Years)</label>
+            <input type="number" id="regExp" class="input" min="0" max="50" value="4" />
+          </div>
+        </div>
+        <div class="form-grid">
+          <div class="field">
+            <label for="regCity" data-i18n="labelCity">City</label>
+            <input type="text" id="regCity" class="input" value="Mumbai" required />
+          </div>
+          <div class="field">
+            <label for="regArea" data-i18n="labelArea">Nearby Area / Chowk</label>
+            <input type="text" id="regArea" class="input" required />
+          </div>
+        </div>
+        <div class="field">
+          <label for="regLangs" data-i18n="labelLanguagesSpoken">Languages You Speak</label>
+          <input type="text" id="regLangs" class="input" value="Hindi, Marathi" />
+        </div>
+        <div class="field">
+          <label for="regAvailability" data-i18n="labelAvailabilityStatus">Current Availability</label>
+          <select id="regAvailability" class="select">
+            <option value="available" data-i18n="optionAvailableNow">Available Today (Ready Now)</option>
+            <option value="busy" data-i18n="optionCurrentlyBusy">Currently Busy (Pick Next Free Time)</option>
+          </select>
+        </div>
+        <div id="regBusyFields" class="busy-picker-box hidden">
+          <label for="regAvailableFrom" data-i18n="busyModalTitle">When will you be free for next work?</label>
+          <div class="preset-row" id="regBusyPresets">
+            <button type="button" class="preset-btn" data-reg-preset="tomorrow" data-i18n="presetTomorrow">Tomorrow 8:00 AM</button>
+            <button type="button" class="preset-btn" data-reg-preset="in2days" data-i18n="presetIn2Days">In 2 Days (8:00 AM)</button>
+            <button type="button" class="preset-btn" data-reg-preset="nextweek" data-i18n="presetNextWeek">Next Week</button>
+          </div>
+          <div class="form-grid" style="margin-top:10px;">
+            <div class="field">
+              <label for="regBusyDate" data-i18n="labelCustomDate">Or Pick Date</label>
+              <input type="date" id="regBusyDate" class="input" />
+            </div>
+            <div class="field">
+              <label for="regBusyTime" data-i18n="labelTimeSlot">Time</label>
+              <select id="regBusyTime" class="select">
+                <option value="8:00 AM" data-i18n="timeMorning">Morning (8:00 AM)</option>
+                <option value="2:00 PM" data-i18n="timeAfternoon">Afternoon (2:00 PM)</option>
+                <option value="6:00 PM" data-i18n="timeEvening">Evening (6:00 PM)</option>
+              </select>
+            </div>
+          </div>
+          <input type="text" id="regAvailableFrom" class="input" style="margin-top:8px;" placeholder="e.g. Tomorrow 8:00 AM" />
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg full-width" data-i18n="btnSaveWorkerCard">
+          Save & Go Live
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: APPLICANTS LIST FOR CONTRACTORS -->
+  <div id="applicantsModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="applicantsModalTitle">
+    <div class="modal-backdrop" data-close-modal="applicantsModal"></div>
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <h3 id="applicantsModalTitle" data-i18n="applicantsModalTitle">Job Applicants</h3>
+        <button type="button" class="modal-close" data-close-modal="applicantsModal" aria-label="Close">✕</button>
+      </div>
+      <div id="applicantsList" class="apps-list"></div>
+    </div>
+  </div>
+
+  <!-- MODAL: SET WORKER BUSY / NEXT FREE TIME (RAPIDO/UBER STYLE) -->
+  <div id="busyModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="busyModalTitle">
+    <div class="modal-backdrop" data-close-modal="busyModal"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="busyModalTitle" data-i18n="busyModalTitle">When will you be free for next work?</h3>
+        <button type="button" class="modal-close" data-close-modal="busyModal" aria-label="Close">✕</button>
+      </div>
+      <p class="modal-subtitle" data-i18n="busyModalDesc">Choose when you can start your next daily-wage job so contractors know when to book you.</p>
+      <div id="busyWorkerSummary" class="modal-summary"></div>
+      <form id="busyForm" class="stack-form">
+        <input type="hidden" id="busyWorkerId" />
+        <div class="preset-row" id="modalBusyPresets">
+          <button type="button" class="preset-btn" data-busy-preset="tomorrow" data-i18n="presetTomorrow">Tomorrow 8:00 AM</button>
+          <button type="button" class="preset-btn" data-busy-preset="in2days" data-i18n="presetIn2Days">In 2 Days (8:00 AM)</button>
+          <button type="button" class="preset-btn" data-busy-preset="nextweek" data-i18n="presetNextWeek">Next Week</button>
+        </div>
+        <div class="form-grid">
+          <div class="field">
+            <label for="busyDate" data-i18n="labelCustomDate">Or Pick Date</label>
+            <input type="date" id="busyDate" class="input" />
+          </div>
+          <div class="field">
+            <label for="busyTime" data-i18n="labelTimeSlot">Time</label>
+            <select id="busyTime" class="select">
+              <option value="8:00 AM" data-i18n="timeMorning">Morning (8:00 AM)</option>
+              <option value="2:00 PM" data-i18n="timeAfternoon">Afternoon (2:00 PM)</option>
+              <option value="6:00 PM" data-i18n="timeEvening">Evening (6:00 PM)</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="busyAvailableFrom" data-i18n="availableFromLabel">Available from</label>
+          <input type="text" id="busyAvailableFrom" class="input" required />
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline" data-close-modal="busyModal" data-i18n="btnCancel">Cancel</button>
+          <button type="submit" class="btn btn-primary" data-i18n="btnSaveAvailability">Save Availability</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: CONFIRM DELETE (OWNER) -->
+  <div id="confirmDeleteModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="confirmDeleteTitle">
+    <div class="modal-backdrop" data-close-modal="confirmDeleteModal"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="confirmDeleteTitle" data-i18n="confirmDeleteTitle">Remove Listing (Owner)</h3>
+        <button type="button" class="modal-close" data-close-modal="confirmDeleteModal" aria-label="Close">✕</button>
+      </div>
+      <p id="confirmDeleteMessage" class="modal-subtitle"></p>
+      <div id="confirmDeletePreview" class="modal-summary"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline" data-close-modal="confirmDeleteModal" data-i18n="btnCancel">Cancel</button>
+        <button type="button" class="btn btn-danger" id="btnConfirmDelete" data-i18n="btnConfirmDelete">Yes, Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: LOGIN AS WORKER OR CUSTOMER -->
+  <div id="authModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+    <div class="modal-backdrop" data-close-modal="authModal"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="authModalTitle" data-i18n="authModalTitle">Login to Apnawork</h3>
+        <button type="button" class="modal-close" data-close-modal="authModal" aria-label="Close">✕</button>
+      </div>
+      <p class="modal-subtitle" data-i18n="authModalDesc">No password needed. Choose your role and enter your Name & 10-digit Mobile.</p>
+      <form id="authForm" class="stack-form">
+        <div class="role-choice-grid" role="radiogroup" aria-label="Select account role">
+          <label class="role-choice-card selected" data-role-card="worker">
+            <input type="radio" name="authRole" value="worker" checked />
+            <div class="role-choice-icon">👷</div>
+            <strong data-i18n="authRoleWorkerTitle">Worker / Mistri</strong>
+            <small data-i18n="authRoleWorkerSub">Edit your own Online/Busy availability & apply for work</small>
+          </label>
+          <label class="role-choice-card" data-role-card="customer">
+            <input type="radio" name="authRole" value="customer" />
+            <div class="role-choice-icon">🏗️</div>
+            <strong data-i18n="authRoleCustomerTitle">Customer / Contractor</strong>
+            <small data-i18n="authRoleCustomerSub">Check worker availability (view-only) & post jobs</small>
+          </label>
+        </div>
+        <div class="field">
+          <label for="authName" data-i18n="labelYourName">Your Full Name</label>
+          <input type="text" id="authName" class="input" required />
+        </div>
+        <div class="field">
+          <label for="authPhone" data-i18n="labelMobile">10-Digit Mobile Number</label>
+          <input type="tel" id="authPhone" class="input" required />
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg full-width" data-i18n="btnContinueAuth">Continue</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Banner -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script>
+// Multilingual translations for Apnawork (English, Hindi, Marathi, Tamil, Bengali, Telugu)
+
+const LANGUAGES = [
+  { code: "en", label: "English", native: "English", speechLang: "en-IN" },
+  { code: "hi", label: "Hindi", native: "हिन्दी", speechLang: "hi-IN" },
+  { code: "mr", label: "Marathi", native: "मराठी", speechLang: "mr-IN" },
+  { code: "ta", label: "Tamil", native: "தமிழ்", speechLang: "ta-IN" },
+  { code: "bn", label: "Bengali", native: "বাংলা", speechLang: "bn-IN" },
+  { code: "te", label: "Telugu", native: "తెలుగు", speechLang: "te-IN" },
+];
+
+const TRADES = {
+  all: {
+    icon: "🛠️",
+    en: "All Work",
+    hi: "सभी काम",
+    mr: "सर्व काम",
+    ta: "அனைத்து வேலை",
+    bn: "সব কাজ",
+    te: "అన్ని పనులు",
+  },
+  mason: {
+    icon: "🧱",
+    en: "Mason (Raj Mistri)",
+    hi: "राज मिस्त्री (Mason)",
+    mr: "गवंडी / राज मिस्त्री",
+    ta: "கொத்தனார் (Mason)",
+    bn: "রাজমিস্ত্রি (Mason)",
+    te: "తాపీ మేస్త్రి (Mason)",
+  },
+  helper: {
+    icon: "🏗️",
+    en: "Helper (Majdoor)",
+    hi: "मजदूर / हेल्पर",
+    mr: "मजूर / हेल्पर",
+    ta: "உதவியாளர் (Helper)",
+    bn: "হেল্পার / জোগাড়ে",
+    te: "హెల్పర్ / కూలీ",
+  },
+  tile_setter: {
+    icon: "🔲",
+    en: "Tile Mistri",
+    hi: "टाइल मिस्त्री",
+    mr: "टाईल मिस्त्री",
+    ta: "டைல்ஸ் மேஸ்திரி",
+    bn: "টাইলস মিস্ত্রি",
+    te: "టైల్స్ మేస్త్రి",
+  },
+  painter: {
+    icon: "🎨",
+    en: "Painter",
+    hi: "पेंटर",
+    mr: "पेंटर / रंगारी",
+    ta: "பெயிண்டர்",
+    bn: "রঙ মিস্ত্রি",
+    te: "పెయింటర్",
+  },
+  bar_bender: {
+    icon: "⛓️",
+    en: "Bar Bender (Sariya)",
+    hi: "सरिया मिस्त्री",
+    mr: "सळई कामगार",
+    ta: "கம்பி கட்டுபவர்",
+    bn: "রড মিস্ত্রি",
+    te: "రాడ్ బెండర్",
+  },
+  plumber: {
+    icon: "🔧",
+    en: "Plumber",
+    hi: "प्लंबर",
+    mr: "प्लंबर",
+    ta: "பிளம்பர்",
+    bn: "প্লাম্বার",
+    te: "ప్లంబర్",
+  },
+  carpenter: {
+    icon: "🪚",
+    en: "Carpenter",
+    hi: "बढ़ई / कारपेंटर",
+    mr: "सुतार",
+    ta: "தச்சர்",
+    bn: "কাঠমিস্ত্রি",
+    te: "వడ్రంగి",
+  },
+  electrician: {
+    icon: "⚡",
+    en: "Electrician",
+    hi: "इलेक्ट्रीशियन",
+    mr: "इलेक्ट्रिशियन",
+    ta: "எலக்ட்ரீஷியன்",
+    bn: "ইলেকট্রিশিয়ান",
+    te: "ఎలక్ట్రీషియన్",
+  },
+};
+
+const PERKS = {
+  tea_lunch: {
+    icon: "☕",
+    en: "Tea & Lunch",
+    hi: "चाय और दोपहर खाना",
+    mr: "चहा आणि जेवण",
+    ta: "தேநீர் & மதிய உணவு",
+    bn: "চা ও দুপুরের খাবার",
+    te: "టీ & మధ్యాహ్న భోజనం",
+  },
+  tools_provided: {
+    icon: "🧰",
+    en: "Tools Provided",
+    hi: "औजार साइट पर मिलेंगे",
+    mr: "साधने साइटवर मिळतील",
+    ta: "கருவிகள் வழங்கப்படும்",
+    bn: "যন্ত্রপাতি সাইটে থাকবে",
+    te: "పనిముట్లు ఇస్తారు",
+  },
+  water_shade: {
+    icon: "💧",
+    en: "Water & Shade",
+    hi: "पानी और छांव की व्यवस्था",
+    mr: "पाणी आणि सावली",
+    ta: "குடிநீர் & நிழல்",
+    bn: "পানীয় জল ও ছাউনি",
+    te: "తాగునీరు & నీడ",
+  },
+  stay_available: {
+    icon: "🏠",
+    en: "Free Stay",
+    hi: "रहने की सुविधा",
+    mr: "राहण्याची सोय",
+    ta: "தங்குமிடம் உண்டு",
+    bn: "থাকার ব্যবস্থা আছে",
+    te: "వసతి సౌకర్యం",
+  },
+  travel_allowance: {
+    icon: "🚌",
+    en: "Travel Fare",
+    hi: "आने-जाने का किराया",
+    mr: "प्रवास खर्च",
+    ta: "பயணப் படி",
+    bn: "যাতায়াত ভাড়া",
+    te: "ప్రయాణ ఖర్చు",
+  },
+};
+
+const TRANSLATIONS = {
+  en: {
+    brandName: "Apnawork",
+    brandTagline: "Daily Wage Construction Jobs • ₹500–₹1000/day",
+    languageLabel: "Language / भाषा",
+    listenHelp: "Listen",
+    stopListening: "Stop",
+    heroTitle: "Find Daily Construction Work Today — ₹500 to ₹1000+ Dehadi",
+    heroSubtitle: "Direct jobs for Masons, Helpers, Painters, Plumbers & Carpenters. Zero commission. Same-day cash or UPI payment.",
+    statVerified: "Verified Sites",
+    statSameDay: "Same-Day Payment",
+    statNoFee: "Zero Commission",
+    tabFindWork: "Find Work",
+    tabHireWorkers: "Post Job / Hire",
+    tabWorkersList: "Available Workers",
+    tabMyWork: "My Applications",
+    btnPostJobQuick: "+ Post a Job",
+    btnRegisterWorker: "Register My Card",
+    searchPlaceholder: "Search mason, plaster, Andheri, Pune...",
+    filterAllCities: "All Cities",
+    wageAll: "All Wages",
+    wage500_650: "₹500 – ₹650",
+    wage650_850: "₹650 – ₹850",
+    wage850_1000: "₹850 – ₹1000+",
+    perDay: "/ day",
+    workersNeeded: "workers needed",
+    workerNeededOne: "worker needed",
+    startToday: "Starts Today",
+    startTomorrow: "Starts Tomorrow",
+    verifiedBadge: "Verified",
+    btnListenCard: "Listen",
+    btnApplyNow: "Apply in 1 Tap",
+    btnApplied: "Applied",
+    btnCallContractor: "Call",
+    btnViewApplicants: "Applicants",
+    contractorLabel: "Contractor",
+    emptyJobsTitle: "No jobs match this filter",
+    emptyJobsDesc: "Try choosing 'All Work' or 'All Wages' to see more daily-wage jobs.",
+    resetFilters: "Show All Jobs",
+    applyModalTitle: "Apply for Daily Wage Job",
+    labelYourName: "Your Full Name",
+    placeholderName: "e.g. Ramesh Kumar",
+    labelMobile: "10-Digit Mobile Number",
+    placeholderMobile: "e.g. 9876543210",
+    labelSkill: "Your Main Work",
+    labelExperience: "Experience (Years)",
+    labelNote: "Short Note (Optional)",
+    placeholderNote: "e.g. I have my own tools and can join at 8 AM",
+    btnSubmitApplication: "Confirm Application",
+    postJobTitle: "Post a Daily Wage Construction Job",
+    postJobDesc: "Hire Masons, Helpers & Skilled Workers directly with daily vetan.",
+    labelJobTitle: "Work Description / Title",
+    placeholderJobTitle: "e.g. Brick wall plastering Mason needed",
+    labelTrade: "Worker Type Needed",
+    labelDailyWage: "Daily Wage / Dehadi (₹)",
+    labelWorkersCount: "How many workers?",
+    labelCity: "City",
+    labelLocation: "Site Area / Landmark",
+    placeholderLocation: "e.g. Wakad Bridge, Near Petrol Pump",
+    labelShift: "Work Timing",
+    labelStartWhen: "When does work start?",
+    labelPaymentMode: "Payment Method",
+    labelContractorName: "Your Name (Contractor / Owner)",
+    labelContractorPhone: "Your 10-Digit Mobile",
+    labelPerks: "Site Facilities Provided",
+    labelDetails: "Work Details",
+    btnPublishJob: "Publish Job Now",
+    registerWorkerTitle: "Create Your Worker Card",
+    registerWorkerDesc: "Let nearby contractors call you directly for ₹500–₹1000 daily jobs.",
+    labelExpectedWage: "Expected Daily Wage (₹)",
+    labelArea: "Nearby Area / Chowk",
+    labelLanguagesSpoken: "Languages You Speak",
+    btnSaveWorkerCard: "Save & Go Live",
+    myWorkTitle: "My Applied Jobs & Daily Earnings",
+    myWorkLookupLabel: "Enter your 10-digit mobile number to view your applications",
+    btnFindMyApps: "Check My Work",
+    noAppsYet: "No applications found for this number yet. Apply to any job in 1 tap!",
+    statusApplied: "Applied",
+    statusHired: "Hired / Selected",
+    statusCompleted: "Completed",
+    statusDeclined: "Not Selected",
+    applicantsModalTitle: "Job Applicants",
+    noApplicantsYet: "No workers have applied yet.",
+    btnHireWorker: "Hire / Select",
+    btnMarkDone: "Mark Paid & Done",
+    availableWorkersTitle: "Workers Ready for Work Today",
+    availableWorkersDesc: "Call any available Mason, Helper, or Technician directly.",
+    yearsExp: "yrs exp",
+    availableTodayBadge: "Available Today",
+    toastJobPosted: "Job posted! Workers can now apply.",
+    toastApplied: "Application sent! Contractor can now see your number.",
+    toastWorkerSaved: "Your worker card is live! Contractors can call you.",
+    toastHired: "Worker marked as Hired!",
+    toastSpeechUnsupported: "Voice readout is not supported on this browser.",
+    heroSpeakText: "Welcome to Apnawork. Find daily wage construction jobs from 500 to 1000 rupees per day. Choose your work and tap Apply.",
+    btnDelete: "Delete",
+    confirmDeleteTitle: "Remove Listing (Owner)",
+    confirmDeleteJob: "Are you sure you want to delete this job listing?",
+    confirmDeleteWorker: "Are you sure you want to delete this worker card?",
+    confirmDeleteApp: "Are you sure you want to remove this application?",
+    btnCancel: "Cancel",
+    btnConfirmDelete: "Yes, Delete",
+    toastDeleted: "Removed successfully.",
+    filterAllWorkers: "All Workers",
+    filterAvailableNow: "Online / Available",
+    filterBusyWorkers: "Busy (Booked)",
+    statusAvailableNow: "Online • Available Today",
+    statusBusy: "Busy • On Work",
+    availableFromLabel: "Available from",
+    btnGoOnline: "Go Online (Available)",
+    btnSetBusy: "Mark Busy",
+    btnCallBookLater: "Call to Book Later",
+    labelAvailabilityStatus: "Current Availability",
+    optionAvailableNow: "Available Today (Ready Now)",
+    optionCurrentlyBusy: "Currently Busy (Pick Next Free Time)",
+    busyModalTitle: "When will you be free for next work?",
+    busyModalDesc: "Choose when you can start your next daily-wage job so contractors know when to book you.",
+    presetTomorrow: "Tomorrow 8:00 AM",
+    presetIn2Days: "In 2 Days (8:00 AM)",
+    presetNextWeek: "Next Week",
+    labelCustomDate: "Or Pick Date",
+    labelTimeSlot: "Time",
+    timeMorning: "Morning (8:00 AM)",
+    timeAfternoon: "Afternoon (2:00 PM)",
+    timeEvening: "Evening (6:00 PM)",
+    btnSaveAvailability: "Save Availability",
+    toastAvailabilityUpdated: "Availability status updated!",
+    emptyWorkersTitle: "No workers match this status",
+    emptyWorkersDesc: "Try switching to 'All Workers' or 'Online / Available'.",
+    btnLoginRole: "Login: Worker / Customer",
+    btnSwitchAccount: "Switch / Logout",
+    rolePromptTitle: "Choose how you want to use Apnawork:",
+    btnLoginWorker: "Login as Worker / Mistri",
+    btnLoginCustomer: "Login as Customer / Contractor",
+    roleWorkerBanner: "Worker Mode — Manage your own availability & apply for daily jobs",
+    roleCustomerBanner: "Customer Mode — Check worker availability (read-only) & post jobs",
+    roleGuestHint: "Viewing as Guest (read-only). Login as a Worker to update your availability, or as a Customer to post jobs & hire.",
+    authModalTitle: "Login to Apnawork",
+    authModalDesc: "No password needed. Choose your role and enter your Name & 10-digit Mobile.",
+    authRoleWorkerTitle: "Worker / Mistri",
+    authRoleWorkerSub: "Edit your own Online/Busy availability & apply for work",
+    authRoleCustomerTitle: "Customer / Contractor",
+    authRoleCustomerSub: "Check worker availability (view-only) & post jobs",
+    btnContinueAuth: "Continue",
+    yourCardBadge: "Your Card",
+    yourJobBadge: "Posted by You",
+    readOnlyCustomerNote: "View-only: Only the worker can update their availability",
+    toastLoggedInWorker: "Logged in as Worker! You can now edit your own availability.",
+    toastLoggedInCustomer: "Logged in as Customer! You can check worker availability & post jobs.",
+    toastLoggedOut: "Switched to Guest view.",
+    customerCannotCreateCard: "Switch to Worker login to create or edit a worker card.",
+    workerCannotPostJob: "Switch to Customer login to post a job or hire applicants.",
+  },
+  hi: {
+    brandName: "अपनावर्क (Apnawork)",
+    brandTagline: "दैनिक निर्माण कार्य • ₹500–₹1000 प्रतिदिन दिहाड़ी",
+    languageLabel: "भाषा / Language",
+    listenHelp: "सुनें",
+    stopListening: "रोकें",
+    heroTitle: "आज ही निर्माण काम पाएं — ₹500 से ₹1000+ रोज़ाना दिहाड़ी",
+    heroSubtitle: "राज मिस्त्री, मजदूर, पेंटर, प्लंबर और कारपेंटर के लिए सीधा काम। कोई कमीशन नहीं। शाम को नकद या UPI पेमेंट।",
+    statVerified: "भरोसेमंद साइट",
+    statSameDay: "उसी दिन दिहाड़ी",
+    statNoFee: "जीरो कमीशन",
+    tabFindWork: "काम खोजें",
+    tabHireWorkers: "काम दें / पोस्ट करें",
+    tabWorkersList: "उपलब्ध कारीगर",
+    tabMyWork: "मेरे आवेदन",
+    btnPostJobQuick: "+ नया काम डालें",
+    btnRegisterWorker: "अपना कार्ड बनाएं",
+    searchPlaceholder: "मिस्त्री, प्लास्टर, अंधेरी, पुणे खोजें...",
+    filterAllCities: "सभी शहर",
+    wageAll: "सभी दिहाड़ी",
+    wage500_650: "₹500 – ₹650",
+    wage650_850: "₹650 – ₹850",
+    wage850_1000: "₹850 – ₹1000+",
+    perDay: "/ दिन",
+    workersNeeded: "कारीगर चाहिए",
+    workerNeededOne: "कारीगर चाहिए",
+    startToday: "आज से शुरू",
+    startTomorrow: "कल से शुरू",
+    verifiedBadge: "सत्यापित",
+    btnListenCard: "सुनें",
+    btnApplyNow: "1 क्लिक में आवेदन",
+    btnApplied: "आवेदन किया",
+    btnCallContractor: "कॉल करें",
+    btnViewApplicants: "आवेदक देखें",
+    contractorLabel: "ठेकेदार",
+    emptyJobsTitle: "इस फ़िल्टर में कोई काम नहीं मिला",
+    emptyJobsDesc: "ज्यादा काम देखने के लिए 'सभी काम' या 'सभी दिहाड़ी' चुनें।",
+    resetFilters: "सभी काम दिखाएं",
+    applyModalTitle: "दिहाड़ी काम के लिए आवेदन करें",
+    labelYourName: "आपका पूरा नाम",
+    placeholderName: "जैसे: रमेश कुमार",
+    labelMobile: "10 अंकों का मोबाइल नंबर",
+    placeholderMobile: "जैसे: 9876543210",
+    labelSkill: "आपका मुख्य काम",
+    labelExperience: "अनुभव (साल में)",
+    labelNote: "छोटा संदेश (वैकल्पिक)",
+    placeholderNote: "जैसे: मेरे पास अपने औजार हैं, सुबह 8 बजे आ सकता हूँ",
+    btnSubmitApplication: "आवेदन पक्का करें",
+    postJobTitle: "दैनिक मजदूरी / दिहाड़ी काम पोस्ट करें",
+    postJobDesc: "सीधे राज मिस्त्री, मजदूर और कारीगर को काम पर रखें।",
+    labelJobTitle: "काम का विवरण / शीर्षक",
+    placeholderJobTitle: "जैसे: दीवार प्लास्टर के लिए राज मिस्त्री चाहिए",
+    labelTrade: "किस कारीगर की जरूरत है?",
+    labelDailyWage: "रोज़ की दिहाड़ी / वेतन (₹)",
+    labelWorkersCount: "कितने कारीगर चाहिए?",
+    labelCity: "शहर",
+    labelLocation: "जगह / मोहल्ला / निशानी",
+    placeholderLocation: "जैसे: वाकड ब्रिज, पेट्रोल पंप के पास",
+    labelShift: "काम का समय",
+    labelStartWhen: "काम कब शुरू होगा?",
+    labelPaymentMode: "पेमेंट का तरीका",
+    labelContractorName: "आपका नाम (ठेकेदार / मालिक)",
+    labelContractorPhone: "आपका 10 अंकों का मोबाइल",
+    labelPerks: "साइट पर मिलने वाली सुविधाएं",
+    labelDetails: "काम की पूरी जानकारी",
+    btnPublishJob: "काम अभी पोस्ट करें",
+    registerWorkerTitle: "अपना कारीगर कार्ड बनाएं",
+    registerWorkerDesc: "आस-पास के ठेकेदार ₹500–₹1000 दिहाड़ी के लिए आपको सीधे कॉल करेंगे।",
+    labelExpectedWage: "मनचाही रोज़ दिहाड़ी (₹)",
+    labelArea: "आपका इलाका / चौक",
+    labelLanguagesSpoken: "आप कौन सी भाषा बोलते हैं",
+    btnSaveWorkerCard: "सेव करें और लाइव हों",
+    myWorkTitle: "मेरे आवेदन और रोज़ की कमाई",
+    myWorkLookupLabel: "अपने आवेदन देखने के लिए अपना 10 अंकों का मोबाइल नंबर डालें",
+    btnFindMyApps: "मेरा काम देखें",
+    noAppsYet: "इस नंबर पर अभी कोई आवेदन नहीं मिला। ऊपर जाकर 1 क्लिक में आवेदन करें!",
+    statusApplied: "आवेदन भेजा गया",
+    statusHired: "काम मिल गया (Hired)",
+    statusCompleted: "काम पूरा व भुगतान",
+    statusDeclined: "चयन नहीं हुआ",
+    applicantsModalTitle: "आवेदन करने वाले कारीगर",
+    noApplicantsYet: "अभी तक किसी ने आवेदन नहीं किया है।",
+    btnHireWorker: "काम पर रखें",
+    btnMarkDone: "भुगतान पूरा करें",
+    availableWorkersTitle: "आज काम के लिए तैयार कारीगर",
+    availableWorkersDesc: "किसी भी उपलब्ध राज मिस्त्री, मजदूर या कारीगर को सीधे कॉल करें।",
+    yearsExp: "साल अनुभव",
+    availableTodayBadge: "आज उपलब्ध",
+    toastJobPosted: "काम पोस्ट हो गया! अब कारीगर आवेदन कर सकते हैं।",
+    toastApplied: "आवेदन हो गया! ठेकेदार अब आपका नंबर देख सकते हैं।",
+    toastWorkerSaved: "आपका कार्ड लाइव हो गया! ठेकेदार आपको कॉल करेंगे।",
+    toastHired: "कारीगर को काम पर चुन लिया गया!",
+    toastSpeechUnsupported: "इस ब्राउज़र में आवाज़ सुविधा उपलब्ध नहीं है।",
+    heroSpeakText: "अपनावर्क में आपका स्वागत है। यहाँ 500 से 1000 रुपये प्रतिदिन दिहाड़ी पर राज मिस्त्री और मजदूर का काम मिलता है। अपना काम चुनें और आवेदन करें।",
+    btnDelete: "हटाएं",
+    confirmDeleteTitle: "लिस्टिंग हटाएं (Owner)",
+    confirmDeleteJob: "क्या आप वाकई इस काम की पोस्ट को हटाना चाहते हैं?",
+    confirmDeleteWorker: "क्या आप वाकई इस कारीगर कार्ड को हटाना चाहते हैं?",
+    confirmDeleteApp: "क्या आप वाकई इस आवेदन को हटाना चाहते हैं?",
+    btnCancel: "रद्द करें",
+    btnConfirmDelete: "हाँ, हटाएं",
+    toastDeleted: "सफलतापूर्वक हटा दिया गया।",
+    filterAllWorkers: "सभी कारीगर",
+    filterAvailableNow: "ऑनलाइन / आज उपलब्ध",
+    filterBusyWorkers: "व्यस्त (काम पर)",
+    statusAvailableNow: "ऑनलाइन • आज उपलब्ध",
+    statusBusy: "व्यस्त • साइट पर",
+    availableFromLabel: "कब से खाली होंगे",
+    btnGoOnline: "ऑनलाइन आएं (उपलब्ध)",
+    btnSetBusy: "व्यस्त करें",
+    btnCallBookLater: "बाद के लिए कॉल करें",
+    labelAvailabilityStatus: "आज की उपलब्धता",
+    optionAvailableNow: "आज उपलब्ध (तुरंत काम के लिए)",
+    optionCurrentlyBusy: "अभी व्यस्त (अगला खाली समय चुनें)",
+    busyModalTitle: "आप अगले काम के लिए कब खाली होंगे?",
+    busyModalDesc: "अपना अगला खाली दिन और समय चुनें ताकि ठेकेदार आपको सही समय पर बुक कर सकें।",
+    presetTomorrow: "कल सुबह 8:00 बजे",
+    presetIn2Days: "2 दिन बाद (सुबह 8:00)",
+    presetNextWeek: "अगले हफ्ते",
+    labelCustomDate: "या तारीख चुनें",
+    labelTimeSlot: "समय",
+    timeMorning: "सुबह (8:00 AM)",
+    timeAfternoon: "दोपहर (2:00 PM)",
+    timeEvening: "शाम (6:00 PM)",
+    btnSaveAvailability: "स्थिति सेव करें",
+    toastAvailabilityUpdated: "उपलब्धता अपडेट हो गई!",
+    emptyWorkersTitle: "इस स्थिति में कोई कारीगर नहीं मिला",
+    emptyWorkersDesc: "'सभी कारीगर' चुनकर देखें।",
+    btnLoginRole: "लॉगिन: कारीगर / ग्राहक",
+    btnSwitchAccount: "बदलें / लॉगआउट",
+    rolePromptTitle: "अपनी भूमिका चुनें:",
+    btnLoginWorker: "कारीगर / मिस्त्री लॉगिन",
+    btnLoginCustomer: "ग्राहक / ठेकेदार लॉगिन",
+    roleWorkerBanner: "कारीगर मोड — अपनी उपलब्धता (Online/Busy) बदलें और काम के लिए आवेदन करें",
+    roleCustomerBanner: "ग्राहक मोड — कारीगरों की उपलब्धता देखें (बदलाव नहीं कर सकते) और काम पोस्ट करें",
+    roleGuestHint: "अभी आप गेस्ट मोड में हैं। अपनी उपलब्धता बदलने के लिए कारीगर लॉगिन करें, या काम देने के लिए ग्राहक लॉगिन करें।",
+    authModalTitle: "अपनावर्क में लॉगिन करें",
+    authModalDesc: "पासवर्ड की जरूरत नहीं। अपनी भूमिका चुनें और नाम व 10 अंकों का मोबाइल नंबर डालें।",
+    authRoleWorkerTitle: "कारीगर / राज मिस्त्री",
+    authRoleWorkerSub: "अपना Online/Busy स्टेटस बदलें और काम पाएं",
+    authRoleCustomerTitle: "ग्राहक / ठेकेदार",
+    authRoleCustomerSub: "कारीगर उपलब्धता देखें (सिर्फ देखने के लिए) और काम पोस्ट करें",
+    btnContinueAuth: "आगे बढ़ें",
+    yourCardBadge: "आपका कार्ड",
+    yourJobBadge: "आपका पोस्ट किया काम",
+    readOnlyCustomerNote: "सिर्फ देखने के लिए: केवल कारीगर ही अपनी उपलब्धता बदल सकता है",
+    toastLoggedInWorker: "कारीगर के रूप में लॉगिन हो गया! अब आप अपनी उपलब्धता बदल सकते हैं।",
+    toastLoggedInCustomer: "ग्राहक के रूप में लॉगिन हो गया! अब आप उपलब्धता देख सकते हैं और काम पोस्ट कर सकते हैं।",
+    toastLoggedOut: "गेस्ट व्यू में आ गए।",
+    customerCannotCreateCard: "कारीगर कार्ड बनाने के लिए कारीगर लॉगिन चुनें।",
+    workerCannotPostJob: "काम पोस्ट करने के लिए ग्राहक / ठेकेदार लॉगिन चुनें।",
+  },
+  mr: {
+    brandName: "अपनावर्क (Apnawork)",
+    brandTagline: "दैनिक बांधकाम रोजगार • ₹500–₹1000 रोजंदारी",
+    languageLabel: "भाषा / Language",
+    listenHelp: "ऐका",
+    stopListening: "थांबवा",
+    heroTitle: "आजच बांधकामाचे काम मिळवा — ₹500 ते ₹1000+ रोजंदारी",
+    heroSubtitle: "गवंडी, मजूर, पेंटर, प्लंबर आणि सुतार यांच्यासाठी थेट काम. कोणतेही कमिशन नाही. संध्याकाळी रोख किंवा UPI पेमेंट.",
+    statVerified: "विश्वसनीय साइट्स",
+    statSameDay: "त्याच दिवशी पगार",
+    statNoFee: "शून्य कमिशन",
+    tabFindWork: "काम शोधा",
+    tabHireWorkers: "काम द्या / पोस्ट करा",
+    tabWorkersList: "उपलब्ध कामगार",
+    tabMyWork: "माझे अर्ज",
+    btnPostJobQuick: "+ नवीन काम टाका",
+    btnRegisterWorker: "तुमचे कार्ड बनवा",
+    searchPlaceholder: "गवंडी, प्लास्टर, पुणे, अंधेरी शोधा...",
+    filterAllCities: "सर्व शहरे",
+    wageAll: "सर्व रोजंदारी",
+    wage500_650: "₹500 – ₹650",
+    wage650_850: "₹650 – ₹850",
+    wage850_1000: "₹850 – ₹1000+",
+    perDay: "/ दिवस",
+    workersNeeded: "कामगार हवेत",
+    workerNeededOne: "कामगार हवा",
+    startToday: "आजपासून सुरू",
+    startTomorrow: "उद्यापासून सुरू",
+    verifiedBadge: "पडताळलेले",
+    btnListenCard: "ऐका",
+    btnApplyNow: "1 क्लिकमध्ये अर्ज",
+    btnApplied: "अर्ज केला",
+    btnCallContractor: "कॉल करा",
+    btnViewApplicants: "अर्जदार पहा",
+    contractorLabel: "ठेकेदार",
+    emptyJobsTitle: "या फिल्टरमध्ये काम सापडले नाही",
+    emptyJobsDesc: "अधिक कामे पाहण्यासाठी 'सर्व काम' किंवा 'सर्व रोजंदारी' निवडा.",
+    resetFilters: "सर्व कामे दाखवा",
+    applyModalTitle: "रोजंदारी कामासाठी अर्ज करा",
+    labelYourName: "तुमचे पूर्ण नाव",
+    placeholderName: "उदा. रमेश पाटील",
+    labelMobile: "10 अंकी मोबाईल नंबर",
+    placeholderMobile: "उदा. 9876543210",
+    labelSkill: "तुमचे मुख्य काम",
+    labelExperience: "अनुभव (वर्षांत)",
+    labelNote: "थोडक्यात माहिती (ऐच्छिक)",
+    placeholderNote: "उदा. माझी स्वतःची साधने आहेत, सकाळी 8 वाजता येऊ शकतो",
+    btnSubmitApplication: "अर्ज पक्का करा",
+    postJobTitle: "रोजंदारी बांधकाम काम पोस्ट करा",
+    postJobDesc: "थेट गवंडी, मजूर आणि कारागीर कामावर ठेवा.",
+    labelJobTitle: "कामाचे शीर्षक",
+    placeholderJobTitle: "उदा. वीट बांधकाम आणि प्लास्टरसाठी गवंडी हवा",
+    labelTrade: "कोणता कामगार हवा आहे?",
+    labelDailyWage: "रोजंदारी / दैनिक वेतन (₹)",
+    labelWorkersCount: "किती कामगार हवेत?",
+    labelCity: "शहर",
+    labelLocation: "ठिकाण / परिसर",
+    placeholderLocation: "उदा. वाकड ब्रिज, पेट्रोल पंपाजवळ",
+    labelShift: "कामाची वेळ",
+    labelStartWhen: "काम कधी सुरू होईल?",
+    labelPaymentMode: "पेमेंट पद्धत",
+    labelContractorName: "तुमचे नाव (ठेकेदार / मालक)",
+    labelContractorPhone: "तुमचा 10 अंकी मोबाईल",
+    labelPerks: "साइटवरील सुविधा",
+    labelDetails: "कामाची सविस्तर माहिती",
+    btnPublishJob: "काम लगेच पोस्ट करा",
+    registerWorkerTitle: "तुमचे कामगार कार्ड बनवा",
+    registerWorkerDesc: "जवळचे ठेकेदार ₹500–₹1000 रोजंदारी कामासाठी थेट कॉल करतील.",
+    labelExpectedWage: "अपेक्षित रोजंदारी (₹)",
+    labelArea: "तुमचा परिसर / चौक",
+    labelLanguagesSpoken: "तुम्ही कोणत्या भाषा बोलता",
+    btnSaveWorkerCard: "सेव्ह करा आणि लाइव्ह व्हा",
+    myWorkTitle: "माझे अर्ज आणि रोजंदारी",
+    myWorkLookupLabel: "तुमचे अर्ज पाहण्यासाठी 10 अंकी मोबाईल नंबर टाका",
+    btnFindMyApps: "माझे काम पहा",
+    noAppsYet: "या नंबरवर अद्याप कोणताही अर्ज नाही. 1 क्लिकमध्ये अर्ज करा!",
+    statusApplied: "अर्ज पाठवला",
+    statusHired: "कामावर निवडले",
+    statusCompleted: "काम व पगार पूर्ण",
+    statusDeclined: "निवड झाली नाही",
+    applicantsModalTitle: "अर्ज केलेले कामगार",
+    noApplicantsYet: "अद्याप कोणीही अर्ज केलेला नाही.",
+    btnHireWorker: "कामावर घ्या",
+    btnMarkDone: "पगार पूर्ण करा",
+    availableWorkersTitle: "आज कामासाठी उपलब्ध कामगार",
+    availableWorkersDesc: "उपलब्ध गवंडी, मजूर किंवा कारागिरांना थेट कॉल करा.",
+    yearsExp: "वर्षे अनुभव",
+    availableTodayBadge: "आज उपलब्ध",
+    toastJobPosted: "काम पोस्ट झाले! कामगार आता अर्ज करू शकतात.",
+    toastApplied: "अर्ज पाठवला! ठेकेदार आता तुमचा नंबर पाहू शकतात.",
+    toastWorkerSaved: "तुमचे कार्ड लाइव्ह झाले! ठेकेदार तुम्हाला कॉल करतील.",
+    toastHired: "कामगाराला कामावर निवडले!",
+    toastSpeechUnsupported: "या ब्राउझरमध्ये आवाज सुविधा उपलब्ध नाही.",
+    heroSpeakText: "अपनावर्क मध्ये आपले स्वागत आहे. येथे दररोज 500 ते 1000 रुपये रोजंदारीवर बांधकाम काम मिळते.",
+    btnDelete: "काढून टाका",
+    confirmDeleteTitle: "नोंद काढून टाका (Owner)",
+    confirmDeleteJob: "तुम्हाला नक्की हे काम काढून टाकायचे आहे का?",
+    confirmDeleteWorker: "तुम्हाला नक्की हे कामगार कार्ड काढून टाकायचे आहे का?",
+    confirmDeleteApp: "तुम्हाला नक्की हा अर्ज काढून टाकायचा आहे का?",
+    btnCancel: "रद्द करा",
+    btnConfirmDelete: "होय, काढून टाका",
+    toastDeleted: "यशस्वीरित्या काढून टाकले.",
+    filterAllWorkers: "सर्व कामगार",
+    filterAvailableNow: "ऑनलाइन / आज उपलब्ध",
+    filterBusyWorkers: "व्यस्त (कामावर)",
+    statusAvailableNow: "ऑनलाइन • आज उपलब्ध",
+    statusBusy: "व्यस्त • कामावर",
+    availableFromLabel: "कधीपासून उपलब्ध",
+    btnGoOnline: "ऑनलाइन या (उपलब्ध)",
+    btnSetBusy: "व्यस्त करा",
+    btnCallBookLater: "पुढील बुकिंगसाठी कॉल",
+    labelAvailabilityStatus: "सध्याची उपलब्धता",
+    optionAvailableNow: "आज उपलब्ध (लगेच तयार)",
+    optionCurrentlyBusy: "सध्या व्यस्त (पुढची तारीख निवडा)",
+    busyModalTitle: "पुढच्या कामासाठी तुम्ही कधी मोकळे व्हाल?",
+    busyModalDesc: "ठेकेदारांना कळण्यासाठी पुढचा उपलब्ध दिवस आणि वेळ निवडा.",
+    presetTomorrow: "उद्या सकाळी 8:00",
+    presetIn2Days: "2 दिवसांनी (सकाळी 8:00)",
+    presetNextWeek: "पुढच्या आठवड्यात",
+    labelCustomDate: "किंवा तारीख निवडा",
+    labelTimeSlot: "वेळ",
+    timeMorning: "सकाळ (8:00 AM)",
+    timeAfternoon: "दुपार (2:00 PM)",
+    timeEvening: "संध्याकाळ (6:00 PM)",
+    btnSaveAvailability: "स्थिती सेव्ह करा",
+    toastAvailabilityUpdated: "उपलब्धता अपडेट झाली!",
+    emptyWorkersTitle: "या स्थितीत कामगार सापडला नाही",
+    emptyWorkersDesc: "'सर्व कामगार' निवडून पहा.",
+    btnLoginRole: "लॉगिन: कामगार / ग्राहक",
+    btnSwitchAccount: "बदला / लॉगआउट",
+    rolePromptTitle: "तुमची भूमिका निवडा:",
+    btnLoginWorker: "कामगार / गवंडी लॉगिन",
+    btnLoginCustomer: "ग्राहक / ठेकेदार लॉगिन",
+    roleWorkerBanner: "कामगार मोड — तुमची स्वतःची उपलब्धता बदला आणि कामासाठी अर्ज करा",
+    roleCustomerBanner: "ग्राहक मोड — कामगारांची उपलब्धता पहा (फक्त पाहण्यासाठी) आणि काम पोस्ट करा",
+    roleGuestHint: "सध्या गेस्ट मोड आहे. उपलब्धता बदलण्यासाठी कामगार म्हणून लॉगिन करा किंवा काम देण्यासाठी ग्राहक म्हणून लॉगिन करा.",
+    authModalTitle: "अपनावर्क मध्ये लॉगिन करा",
+    authModalDesc: "पासवर्डची गरज नाही. भूमिका निवडा आणि नाव व 10 अंकी मोबाईल नंबर टाका.",
+    authRoleWorkerTitle: "कामगार / गवंडी",
+    authRoleWorkerSub: "तुमची Online/Busy स्थिती बदला आणि काम मिळवा",
+    authRoleCustomerTitle: "ग्राहक / ठेकेदार",
+    authRoleCustomerSub: "कामगारांची उपलब्धता पहा आणि काम पोस्ट करा",
+    btnContinueAuth: "पुढे जा",
+    yourCardBadge: "तुमचे कार्ड",
+    yourJobBadge: "तुम्ही पोस्ट केलेले",
+    readOnlyCustomerNote: "फक्त पाहण्यासाठी: फक्त कामगार स्वतःची उपलब्धता बदलू शकतो",
+    toastLoggedInWorker: "कामगार म्हणून लॉगिन झाले!",
+    toastLoggedInCustomer: "ग्राहक म्हणून लॉगिन झाले!",
+    toastLoggedOut: "गेस्ट मोड सुरू झाला.",
+    customerCannotCreateCard: "कार्ड बनवण्यासाठी कामगार लॉगिन निवडा.",
+    workerCannotPostJob: "काम पोस्ट करण्यासाठी ग्राहक लॉगिन निवडा.",
+  },
+  ta: {
+    brandName: "அப்னாவொர்க் (Apnawork)",
+    brandTagline: "தினக்கூலி கட்டுமான வேலைகள் • ₹500–₹1000 / நாள்",
+    languageLabel: "மொழி / Language",
+    listenHelp: "கேளுங்கள்",
+    stopListening: "நிறுத்து",
+    heroTitle: "இன்றே தினக்கூலி கட்டுமான வேலை பெறுங்கள் — ₹500 முதல் ₹1000+",
+    heroSubtitle: "கொத்தனார், உதவியாளர், பெயிண்டர், பிளம்பர் & தச்சர்களுக்கு நேரடி வேலை. கமிஷன் இல்லை. அன்றே ரொக்கம் அல்லது UPI.",
+    statVerified: "உறுதி செய்யப்பட்ட தளங்கள்",
+    statSameDay: "அன்றே சம்பளம்",
+    statNoFee: "கமிஷன் இல்லை",
+    tabFindWork: "வேலை தேடு",
+    tabHireWorkers: "வேலை பதிவிடு",
+    tabWorkersList: "உள்ள தொழிலாளர்கள்",
+    tabMyWork: "என் விண்ணப்பங்கள்",
+    btnPostJobQuick: "+ வேலை பதிவிடு",
+    btnRegisterWorker: "அட்டை உருவாக்கு",
+    searchPlaceholder: "கொத்தனார், சென்னை, டைல்ஸ் தேடுங்கள்...",
+    filterAllCities: "அனைத்து நகரங்கள்",
+    wageAll: "அனைத்து கூலி",
+    wage500_650: "₹500 – ₹650",
+    wage650_850: "₹650 – ₹850",
+    wage850_1000: "₹850 – ₹1000+",
+    perDay: "/ நாள்",
+    workersNeeded: "தொழிலாளர்கள் தேவை",
+    workerNeededOne: "தொழிலாளர் தேவை",
+    startToday: "இன்று தொடக்கம்",
+    startTomorrow: "நாளை தொடக்கம்",
+    verifiedBadge: "சரிபார்க்கப்பட்டது",
+    btnListenCard: "கேளுங்கள்",
+    btnApplyNow: "1 கிளிக்கில் விண்ணப்பி",
+    btnApplied: "விண்ணப்பித்தது",
+    btnCallContractor: "அழை",
+    btnViewApplicants: "விண்ணப்பதாரர்கள்",
+    contractorLabel: "ஒப்பந்ததாரர்",
+    emptyJobsTitle: "இந்த தேடலில் வேலை இல்லை",
+    emptyJobsDesc: "அதிக வேலைகளைப் பார்க்க 'அனைத்து வேலை' என்பதைத் தேர்ந்தெடுக்கவும்.",
+    resetFilters: "அனைத்து வேலைகளும்",
+    applyModalTitle: "தினக்கூலி வேலைக்கு விண்ணப்பிக்கவும்",
+    labelYourName: "உங்கள் முழுப் பெயர்",
+    placeholderName: "எ.கா. முத்து செல்வம்",
+    labelMobile: "10 இலக்க மொபைல் எண்",
+    placeholderMobile: "எ.கா. 9876543210",
+    labelSkill: "உங்கள் முக்கிய வேலை",
+    labelExperience: "அனுபவம் (ஆண்டுகள்)",
+    labelNote: "சிறிய குறிப்பு (விருப்பம்)",
+    placeholderNote: "எ.கா. என்னிடம் கருவிகள் உள்ளன, காலை 8 மணிக்கு வருவேன்",
+    btnSubmitApplication: "விண்ணப்பத்தை உறுதி செய்",
+    postJobTitle: "தினக்கூலி கட்டுமான வேலை பதிவிடவும்",
+    postJobDesc: "கொத்தனார் மற்றும் தொழிலாளர்களை நேரடியாக வேலைக்கு அமர்த்துங்கள்.",
+    labelJobTitle: "வேலை தலைப்பு",
+    placeholderJobTitle: "எ.கா. சுவர் பூச்சு வேலைக்கு கொத்தனார் தேவை",
+    labelTrade: "தேவையான தொழிலாளர் வகை",
+    labelDailyWage: "தினசரி கூலி (₹)",
+    labelWorkersCount: "எத்தனை நபர்கள் தேவை?",
+    labelCity: "நகரம்",
+    labelLocation: "பகுதி / அடையாளம்",
+    placeholderLocation: "எ.கா. தி. நகர் பேருந்து நிலையம் அருகில்",
+    labelShift: "வேலை நேரம்",
+    labelStartWhen: "வேலை எப்போது தொடங்கும்?",
+    labelPaymentMode: "பணம் வழங்கும் முறை",
+    labelContractorName: "உங்கள் பெயர் (ஒப்பந்ததாரர்)",
+    labelContractorPhone: "10 இலக்க மொபைல் எண்",
+    labelPerks: "தளத்தில் உள்ள வசதிகள்",
+    labelDetails: "வேலை விவரங்கள்",
+    btnPublishJob: "வேலையை வெளியிடு",
+    registerWorkerTitle: "தொழிலாளர் அட்டை உருவாக்கவும்",
+    registerWorkerDesc: "அருகிலுள்ள ஒப்பந்ததாரர்கள் ₹500–₹1000 வேலைக்கு நேரடியாக அழைப்பார்கள்.",
+    labelExpectedWage: "எதிர்பார்க்கும் தினக்கூலி (₹)",
+    labelArea: "உங்கள் பகுதி",
+    labelLanguagesSpoken: "பேசும் மொழிகள்",
+    btnSaveWorkerCard: "சேமித்து வெளியிடு",
+    myWorkTitle: "என் விண்ணப்பங்கள் மற்றும் வருமானம்",
+    myWorkLookupLabel: "விண்ணப்பங்களைப் பார்க்க 10 இலக்க மொபைல் எண்ணை உள்ளிடவும்",
+    btnFindMyApps: "விண்ணப்பம் பார்",
+    noAppsYet: "இந்த எண்ணில் விண்ணப்பங்கள் இல்லை. 1 கிளிக்கில் விண்ணப்பிக்கவும்!",
+    statusApplied: "விண்ணப்பிக்கப்பட்டது",
+    statusHired: "தேர்வு செய்யப்பட்டது",
+    statusCompleted: "முடிந்தது & பணம் பெற்றது",
+    statusDeclined: "தேர்வாகவில்லை",
+    applicantsModalTitle: "விண்ணப்பித்த தொழிலாளர்கள்",
+    noApplicantsYet: "இதுவரை யாரும் விண்ணப்பிக்கவில்லை.",
+    btnHireWorker: "வேலைக்கு எடு",
+    btnMarkDone: "முடிந்தது என குறி",
+    availableWorkersTitle: "இன்று வேலைக்குத் தயாராக உள்ளவர்கள்",
+    availableWorkersDesc: "கொத்தனார் அல்லது உதவியாளரை நேரடியாக அழைக்கவும்.",
+    yearsExp: "ஆண்டு அனுபவம்",
+    availableTodayBadge: "இன்று தயார்",
+    toastJobPosted: "வேலை வெளியிடப்பட்டது!",
+    toastApplied: "விண்ணப்பம் அனுப்பப்பட்டது!",
+    toastWorkerSaved: "உங்கள் அட்டை சேமிக்கப்பட்டது!",
+    toastHired: "தொழிலாளர் தேர்வு செய்யப்பட்டார்!",
+    toastSpeechUnsupported: "இந்த உலாவியில் குரல் வசதி இல்லை.",
+    heroSpeakText: "அப்னாவொர்க்கிற்கு வரவேற்கிறோம். தினமும் 500 முதல் 1000 ரூபாய் கூலியில் கட்டுமான வேலைகள் உள்ளன.",
+    btnDelete: "நீக்கு",
+    confirmDeleteTitle: "பதிவை நீக்கு (Owner)",
+    confirmDeleteJob: "இந்த வேலை பதிவை நிச்சயமாக நீக்க விரும்புகிறீர்களா?",
+    confirmDeleteWorker: "இந்த தொழிலாளர் அட்டையை நிச்சயமாக நீக்க விரும்புகிறீர்களா?",
+    confirmDeleteApp: "இந்த விண்ணப்பத்தை நிச்சயமாக நீக்க விரும்புகிறீர்களா?",
+    btnCancel: "ரத்து செய்",
+    btnConfirmDelete: "ஆம், நீக்கு",
+    toastDeleted: "வெற்றிகரமாக நீக்கப்பட்டது.",
+    filterAllWorkers: "அனைத்து தொழிலாளர்கள்",
+    filterAvailableNow: "ஆன்லைன் / இன்று தயார்",
+    filterBusyWorkers: "வேலையில் உள்ளார் (Busy)",
+    statusAvailableNow: "ஆன்லைன் • இன்று தயார்",
+    statusBusy: "வேலையில் உள்ளார்",
+    availableFromLabel: "எப்போது கிடைப்பார்",
+    btnGoOnline: "ஆன்லைன் வா (தயார்)",
+    btnSetBusy: "பிஸி என மாற்று",
+    btnCallBookLater: "பின்னர் பதிவு செய்ய அழை",
+    labelAvailabilityStatus: "தற்போதைய நிலை",
+    optionAvailableNow: "இன்று தயார்",
+    optionCurrentlyBusy: "தற்போது பிஸி (அடுத்த நேரத்தைத் தேர்ந்தெடு)",
+    busyModalTitle: "அடுத்த வேலைக்கு எப்போது தயாராக இருப்பீர்கள்?",
+    busyModalDesc: "ஒப்பந்ததாரர்கள் உங்களை முன்பதிவு செய்ய அடுத்த நேரத்தைத் தேர்ந்தெடுக்கவும்.",
+    presetTomorrow: "நாளை காலை 8:00",
+    presetIn2Days: "2 நாட்களில்",
+    presetNextWeek: "அடுத்த வாரம்",
+    labelCustomDate: "அல்லது தேதி",
+    labelTimeSlot: "நேரம்",
+    timeMorning: "காலை (8:00 AM)",
+    timeAfternoon: "மதியம் (2:00 PM)",
+    timeEvening: "மாலை (6:00 PM)",
+    btnSaveAvailability: "நிலையைச் சேமி",
+    toastAvailabilityUpdated: "நிலை புதுப்பிக்கப்பட்டது!",
+    emptyWorkersTitle: "இந்த நிலையில் தொழிலாளர்கள் இல்லை",
+    emptyWorkersDesc: "'அனைத்து தொழிலாளர்கள்' என்பதைத் தேர்ந்தெடுக்கவும்.",
+    btnLoginRole: "உள்நுழைக: தொழிலாளர் / வாடிக்கையாளர்",
+    btnSwitchAccount: "மாற்று / வெளியேறு",
+    rolePromptTitle: "உங்கள் பங்கைத் தேர்ந்தெடுக்கவும்:",
+    btnLoginWorker: "தொழிலாளர் / கொத்தனார் உள்நுழைவு",
+    btnLoginCustomer: "வாடிக்கையாளர் / ஒப்பந்ததாரர் உள்நுழைவு",
+    roleWorkerBanner: "தொழிலாளர் முறை — உங்கள் இருப்பை (Online/Busy) மாற்றவும்",
+    roleCustomerBanner: "வாடிக்கையாளர் முறை — தொழிலாளர் இருப்பை மட்டும் பார்க்கவும் & வேலை பதிவிடவும்",
+    roleGuestHint: "விருந்தினர் பார்வை. உங்கள் இருப்பை மாற்ற தொழிலாளராக உள்நுழையவும்.",
+    authModalTitle: "அப்னாவொர்க்கில் உள்நுழைக",
+    authModalDesc: "கடவுச்சொல் தேவையில்லை. உங்கள் பங்கு, பெயர் & 10 இலக்க மொபைல் எண்ணை உள்ளிடவும்.",
+    authRoleWorkerTitle: "தொழிலாளர் / கொத்தனார்",
+    authRoleWorkerSub: "உங்கள் Online/Busy நிலையை மாற்றவும் & வேலைக்கு விண்ணப்பிக்கவும்",
+    authRoleCustomerTitle: "வாடிக்கையாளர் / ஒப்பந்ததாரர்",
+    authRoleCustomerSub: "தொழிலாளர் இருப்பை பார்க்கவும் & வேலை பதிவிடவும்",
+    btnContinueAuth: "தொடரவும்",
+    yourCardBadge: "உங்கள் அட்டை",
+    yourJobBadge: "நீங்கள் பதிவிட்டது",
+    readOnlyCustomerNote: "பார்க்க மட்டும்: தொழிலாளர் மட்டுமே தனது நிலையை மாற்ற முடியும்",
+    toastLoggedInWorker: "தொழிலாளராக உள்நுழைந்துள்ளீர்கள்!",
+    toastLoggedInCustomer: "வாடிக்கையாளராக உள்நுழைந்துள்ளீர்கள்!",
+    toastLoggedOut: "விருந்தினர் பார்வைக்கு மாற்றப்பட்டது.",
+    customerCannotCreateCard: "தொழிலாளர் அட்டை உருவாக்க தொழிலாளர் உள்நுழைவுக்கு மாறவும்.",
+    workerCannotPostJob: "வேலை பதிவிட வாடிக்கையாளர் உள்நுழைவுக்கு மாறவும்.",
+  },
+  bn: {
+    brandName: "আপনাওয়ার্ক (Apnawork)",
+    brandTagline: "দৈনিক নির্মাণ কাজ • ₹500–₹1000 প্রতিদিনের হাজিরা",
+    languageLabel: "ভাষা / Language",
+    listenHelp: "শুনুন",
+    stopListening: "থামান",
+    heroTitle: "আজই নির্মাণ কাজ পান — ₹500 থেকে ₹1000+ দৈনিক হাজিরা",
+    heroSubtitle: "রাজমিস্ত্রি, জোগাড়ে, রঙ মিস্ত্রি, প্লাম্বার ও কাঠমিস্ত্রিদের জন্য সরাসরি কাজ। কোনো কমিশন নেই। দিনশেষে নগদ বা UPI।",
+    statVerified: "যাচাইকৃত সাইট",
+    statSameDay: "একই দিনে টাকা",
+    statNoFee: "কোনো কমিশন নেই",
+    tabFindWork: "কাজ খুঁজুন",
+    tabHireWorkers: "কাজ দিন / পোস্ট",
+    tabWorkersList: "উপলব্ধ মিস্ত্রি",
+    tabMyWork: "আমার আবেদন",
+    btnPostJobQuick: "+ নতুন কাজ দিন",
+    btnRegisterWorker: "কার্ড তৈরি করুন",
+    searchPlaceholder: "রাজমিস্ত্রি, প্লাস্টার, কলকাতা খুঁজুন...",
+    filterAllCities: "সব শহর",
+    wageAll: "সব হাজিরা",
+    wage500_650: "₹500 – ₹650",
+    wage650_850: "₹650 – ₹850",
+    wage850_1000: "₹850 – ₹1000+",
+    perDay: "/ দিন",
+    workersNeeded: "জন মিস্ত্রি চাই",
+    workerNeededOne: "জন মিস্ত্রি চাই",
+    startToday: "আজ থেকে শুরু",
+    startTomorrow: "আগামীকাল শুরু",
+    verifiedBadge: "যাচাইকৃত",
+    btnListenCard: "শুনুন",
+    btnApplyNow: "১ ক্লিকে আবেদন",
+    btnApplied: "আবেদন করা হয়েছে",
+    btnCallContractor: "কল করুন",
+    btnViewApplicants: "আবেদনকারী",
+    contractorLabel: "ঠিকাদার",
+    emptyJobsTitle: "এই ফিল্টারে কোনো কাজ পাওয়া যায়নি",
+    emptyJobsDesc: "আরও কাজ দেখতে 'সব কাজ' বা 'সব হাজিরা' বেছে নিন।",
+    resetFilters: "সব কাজ দেখুন",
+    applyModalTitle: "দৈনিক কাজের জন্য আবেদন করুন",
+    labelYourName: "আপনার পুরো নাম",
+    placeholderName: "যেমন: তাপস মণ্ডল",
+    labelMobile: "১০ সংখ্যার মোবাইল নম্বর",
+    placeholderMobile: "যেমন: 9876543210",
+    labelSkill: "আপনার প্রধান কাজ",
+    labelExperience: "অভিজ্ঞতা (বছর)",
+    labelNote: "ছোট বার্তা (ঐচ্ছিক)",
+    placeholderNote: "যেমন: আমার নিজের যন্ত্রপাতি আছে, সকাল ৮টায় আসতে পারব",
+    btnSubmitApplication: "আবেদন নিশ্চিত করুন",
+    postJobTitle: "দৈনিক নির্মাণ কাজ পোস্ট করুন",
+    postJobDesc: "সরাসরি রাজমিস্ত্রি ও জোগাড়ে নিয়োগ করুন।",
+    labelJobTitle: "কাজের বিবরণ / শিরোনাম",
+    placeholderJobTitle: "যেমন: দেওয়াল প্লাস্টারের জন্য রাজমিস্ত্রি চাই",
+    labelTrade: "কোন মিস্ত্রি প্রয়োজন?",
+    labelDailyWage: "দৈনিক হাজিরা / বেতন (₹)",
+    labelWorkersCount: "কতজন কর্মী প্রয়োজন?",
+    labelCity: "শহর",
+    labelLocation: "এলাকা / ল্যান্ডমার্ক",
+    placeholderLocation: "যেমন: সল্টলেক সেক্টর ৫",
+    labelShift: "কাজের সময়",
+    labelStartWhen: "কাজ কবে শুরু হবে?",
+    labelPaymentMode: "টাকা দেওয়ার পদ্ধতি",
+    labelContractorName: "আপনার নাম (ঠিকাদার)",
+    labelContractorPhone: "আপনার ১০ সংখ্যার মোবাইল",
+    labelPerks: "সাইটের সুবিধাসমূহ",
+    labelDetails: "বিস্তারিত তথ্য",
+    btnPublishJob: "কাজ প্রকাশ করুন",
+    registerWorkerTitle: "আপনার কর্মী কার্ড তৈরি করুন",
+    registerWorkerDesc: "আশেপাশের ঠিকাদাররা ₹500–₹1000 কাজের জন্য আপনাকে সরাসরি কল করবেন।",
+    labelExpectedWage: "প্রত্যাশিত দৈনিক হাজিরা (₹)",
+    labelArea: "আপনার এলাকা",
+    labelLanguagesSpoken: "আপনি যে ভাষা বলেন",
+    btnSaveWorkerCard: "সেভ ও লাইভ করুন",
+    myWorkTitle: "আমার আবেদন ও দৈনিক আয়",
+    myWorkLookupLabel: "আপনার আবেদন দেখতে ১০ সংখ্যার মোবাইল নম্বর দিন",
+    btnFindMyApps: "কাজ দেখুন",
+    noAppsYet: "এই নম্বরে কোনো আবেদন পাওয়া যায়নি। ১ ক্লিকে আবেদন করুন!",
+    statusApplied: "আবেদন পাঠানো হয়েছে",
+    statusHired: "কাজে নেওয়া হয়েছে",
+    statusCompleted: "সম্পন্ন ও টাকা পরিশোধ",
+    statusDeclined: "নির্বাচিত হয়নি",
+    applicantsModalTitle: "আবেদনকারী কর্মীরা",
+    noApplicantsYet: "এখনো কেউ আবেদন করেনি।",
+    btnHireWorker: "কাজে নিন",
+    btnMarkDone: "সম্পন্ন চিহ্নিত করুন",
+    availableWorkersTitle: "আজ কাজের জন্য প্রস্তুত কর্মীরা",
+    availableWorkersDesc: "যেকোনো রাজমিস্ত্রি বা হেল্পারকে সরাসরি কল করুন।",
+    yearsExp: "বছরের অভিজ্ঞতা",
+    availableTodayBadge: "আজ উপলব্ধ",
+    toastJobPosted: "কাজ পোস্ট হয়েছে!",
+    toastApplied: "আবেদন সম্পন্ন হয়েছে!",
+    toastWorkerSaved: "আপনার কার্ড লাইভ হয়েছে!",
+    toastHired: "কর্মীকে কাজে নির্বাচন করা হয়েছে!",
+    toastSpeechUnsupported: "এই ব্রাউজারে ভয়েস সুবিধা নেই।",
+    heroSpeakText: "আপনাওয়ার্কে স্বাগতম। প্রতিদিন ৫০০ থেকে ১০০০ টাকা হাজিরায় রাজমিস্ত্রি ও হেল্পারের কাজ এখানে পাওয়া যায়।",
+    btnDelete: "মুছে ফেলুন",
+    confirmDeleteTitle: "তালিকা মুছুন (Owner)",
+    confirmDeleteJob: "আপনি কি নিশ্চিত যে এই কাজের পোস্টটি মুছে ফেলতে চান?",
+    confirmDeleteWorker: "আপনি কি নিশ্চিত যে এই কর্মী কার্ডটি মুছে ফেলতে চান?",
+    confirmDeleteApp: "আপনি কি নিশ্চিত যে এই আবেদনটি মুছে ফেলতে চান?",
+    btnCancel: "বাতিল",
+    btnConfirmDelete: "হ্যাঁ, মুছুন",
+    toastDeleted: "সফলভাবে মুছে ফেলা হয়েছে।",
+    filterAllWorkers: "সব কর্মী",
+    filterAvailableNow: "অনলাইন / আজ উপলব্ধ",
+    filterBusyWorkers: "ব্যস্ত (কাজে আছেন)",
+    statusAvailableNow: "অনলাইন • আজ উপলব্ধ",
+    statusBusy: "ব্যস্ত • কাজে আছেন",
+    availableFromLabel: "কবে থেকে ফাঁকা",
+    btnGoOnline: "অনলাইন আসুন (উপলব্ধ)",
+    btnSetBusy: "ব্যস্ত চিহ্নিত করুন",
+    btnCallBookLater: "পরের কাজের জন্য কল করুন",
+    labelAvailabilityStatus: "বর্তমান অবস্থা",
+    optionAvailableNow: "আজ উপলব্ধ (এখনই প্রস্তুত)",
+    optionCurrentlyBusy: "বর্তমানে ব্যস্ত (পরবর্তী সময় বেছে নিন)",
+    busyModalTitle: "পরবর্তী কাজের জন্য কবে ফাঁকা হবেন?",
+    busyModalDesc: "ঠিকাদাররা যেন সঠিক সময়ে যোগাযোগ করতে পারেন, তার জন্য সময় বেছে নিন।",
+    presetTomorrow: "আগামীকাল সকাল ৮:০০",
+    presetIn2Days: "২ দিন পর",
+    presetNextWeek: "আগামী সপ্তাহে",
+    labelCustomDate: "অথবা তারিখ বেছে নিন",
+    labelTimeSlot: "সময়",
+    timeMorning: "সকাল (8:00 AM)",
+    timeAfternoon: "দুপুর (2:00 PM)",
+    timeEvening: "সন্ধ্যা (6:00 PM)",
+    btnSaveAvailability: "অবস্থা সেভ করুন",
+    toastAvailabilityUpdated: "উপলব্ধতা আপডেট হয়েছে!",
+    emptyWorkersTitle: "এই অবস্থায় কোনো কর্মী নেই",
+    emptyWorkersDesc: "'সব কর্মী' বেছে দেখুন।",
+    btnLoginRole: "লগইন: কর্মী / গ্রাহক",
+    btnSwitchAccount: "পরিবর্তন / লগআউট",
+    rolePromptTitle: "আপনার ভূমিকা বেছে নিন:",
+    btnLoginWorker: "কর্মী / মিস্ত্রি লগইন",
+    btnLoginCustomer: "গ্রাহক / ঠিকাদার লগইন",
+    roleWorkerBanner: "কর্মী মোড — নিজের উপলব্ধতা (Online/Busy) পরিবর্তন করুন",
+    roleCustomerBanner: "গ্রাহক মোড — কর্মীদের উপলব্ধতা দেখুন (শুধু দেখার জন্য) এবং কাজ পোস্ট করুন",
+    roleGuestHint: "গেস্ট মোড। নিজের স্ট্যাটাস বদলাতে কর্মী হিসেবে লগইন করুন।",
+    authModalTitle: "আপনাওয়ার্কে লগইন করুন",
+    authModalDesc: "পাসওয়ার্ড লাগবে না। আপনার ভূমিকা, নাম ও ১০ সংখ্যার মোবাইল দিন।",
+    authRoleWorkerTitle: "কর্মী / রাজমিস্ত্রি",
+    authRoleWorkerSub: "নিজের Online/Busy স্ট্যাটাস বদলান ও কাজের আবেদন করুন",
+    authRoleCustomerTitle: "গ্রাহক / ঠিকাদার",
+    authRoleCustomerSub: "কর্মীদের উপলব্ধতা দেখুন ও কাজ পোস্ট করুন",
+    btnContinueAuth: "এগিয়ে যান",
+    yourCardBadge: "আপনার কার্ড",
+    yourJobBadge: "আপনার পোস্ট",
+    readOnlyCustomerNote: "শুধু দেখার জন্য: শুধুমাত্র কর্মী নিজের স্ট্যাটাস বদলাতে পারবেন",
+    toastLoggedInWorker: "কর্মী হিসেবে লগইন সম্পন্ন হয়েছে!",
+    toastLoggedInCustomer: "গ্রাহক হিসেবে লগইন সম্পন্ন হয়েছে!",
+    toastLoggedOut: "গেস্ট মোডে ফিরে গেছেন।",
+    customerCannotCreateCard: "কার্ড তৈরি করতে কর্মী লগইনে যান।",
+    workerCannotPostJob: "কাজ পোস্ট করতে গ্রাহক লগইনে যান।",
+  },
+  te: {
+    brandName: "అప్నావర్క్ (Apnawork)",
+    brandTagline: "రోజువారీ నిర్మాణ పనులు • ₹500–₹1000 దినసరి కూలి",
+    languageLabel: "భాష / Language",
+    listenHelp: "వినండి",
+    stopListening: "ఆపండి",
+    heroTitle: "ఈరోజే నిర్మాణ పని పొందండి — రోజుకు ₹500 నుండి ₹1000+ కూలి",
+    heroSubtitle: "తాపీ మేస్త్రి, కూలీ, పెయింటర్, ప్లంబర్ & వడ్రంగుల కోసం నేరుగా పనులు. కమిషన్ లేదు. అదే రోజు నగదు లేదా UPI చెల్లింపు.",
+    statVerified: "ధృవీకరించబడిన సైట్లు",
+    statSameDay: "అదే రోజు కూలి",
+    statNoFee: "జీరో కమిషన్",
+    tabFindWork: "పని వెతకండి",
+    tabHireWorkers: "పని ఇవ్వండి",
+    tabWorkersList: "అందుబాటులో కార్మికులు",
+    tabMyWork: "నా దరఖాస్తులు",
+    btnPostJobQuick: "+ పని పోస్ట్ చేయండి",
+    btnRegisterWorker: "కార్డు তৈরি చేయండి",
+    searchPlaceholder: "మేస్త్రి, హైదరాబాద్, ప్లాస్టరింగ్...",
+    filterAllCities: "అన్ని నగరాలు",
+    wageAll: "అన్ని కూలీలు",
+    wage500_650: "₹500 – ₹650",
+    wage650_850: "₹650 – ₹850",
+    wage850_1000: "₹850 – ₹1000+",
+    perDay: "/ రోజు",
+    workersNeeded: "కార్మికులు కావాలి",
+    workerNeededOne: "కార్మికుడు కావాలి",
+    startToday: "ఈరోజే ప్రారంభం",
+    startTomorrow: "రేపు ప్రారంభం",
+    verifiedBadge: "ధృవీకరించబడింది",
+    btnListenCard: "వినండి",
+    btnApplyNow: "1 క్లిక్ దరఖాస్తు",
+    btnApplied: "దరఖాస్తు చేశారు",
+    btnCallContractor: "కాల్ చేయండి",
+    btnViewApplicants: "దరఖాస్తుదారులు",
+    contractorLabel: "కాంట్రాక్టర్",
+    emptyJobsTitle: "ఈ ఫిల్టర్‌లో పనులు లేవు",
+    emptyJobsDesc: "మరిన్ని పనులు చూడటానికి 'అన్ని పనులు' ఎంచుకోండి.",
+    resetFilters: "అన్ని పనులు చూపించు",
+    applyModalTitle: "రోజువారీ పనికి దరఖాస్తు చేయండి",
+    labelYourName: "మీ పూర్తి పేరు",
+    placeholderName: "ఉదా. శ్రీను నాయక్",
+    labelMobile: "10 అంకెల మొబైల్ నంబర్",
+    placeholderMobile: "ఉదా. 9876543210",
+    labelSkill: "మీ ప్రధాన పని",
+    labelExperience: "అనుభవం (సంవత్సరాలు)",
+    labelNote: "చిన్న సందేశం (ఐచ్ఛికం)",
+    placeholderNote: "ఉదా. నా దగ్గర పనిముట్లు ఉన్నాయి, ఉదయం 8 గంటలకు వస్తాను",
+    btnSubmitApplication: "దరఖాస్తు నిర్ధారించండి",
+    postJobTitle: "రోజువారీ నిర్మాణ పనిని పోస్ట్ చేయండి",
+    postJobDesc: "తాపీ మేస్త్రీలు & కార్మికులను నేరుగా నియమించుకోండి.",
+    labelJobTitle: "పని వివరణ / శీర్షిక",
+    placeholderJobTitle: "ఉదా. గోడ ప్లాస్టరింగ్ కోసం మేస్త్రి కావాలి",
+    labelTrade: "ఏ కార్మికుడు కావాలి?",
+    labelDailyWage: "రోజువారీ కూలి (₹)",
+    labelWorkersCount: "ఎంతమంది కార్మికులు కావాలి?",
+    labelCity: "నగరం",
+    labelLocation: "ప్రాంతం / గుర్తు",
+    placeholderLocation: "ఉదా. గచ్చిబౌలి సర్కిల్ దగ్గర",
+    labelShift: "పని సమయం",
+    labelStartWhen: "పని ఎప్పుడు ప్రారంభమవుతుంది?",
+    labelPaymentMode: "చెల్లింపు విధానం",
+    labelContractorName: "మీ పేరు (కాంట్రాక్టర్)",
+    labelContractorPhone: "మీ 10 అంకెల మొబైల్",
+    labelPerks: "సైట్ వద్ద సౌకర్యాలు",
+    labelDetails: "పని వివరాలు",
+    btnPublishJob: "పనిని పోస్ట్ చేయండి",
+    registerWorkerTitle: "మీ కార్మిక కార్డును సృష్టించండి",
+    registerWorkerDesc: "సమీప కాంట్రాక్టర్లు ₹500–₹1000 పనుల కోసం నేరుగా కాల్ చేస్తారు.",
+    labelExpectedWage: "ఆశించే రోజువారీ కూలి (₹)",
+    labelArea: "మీ ప్రాంతం",
+    labelLanguagesSpoken: "మీరు మాట్లాడే భాషలు",
+    btnSaveWorkerCard: "సేవ్ చేసి లైవ్ చేయండి",
+    myWorkTitle: "నా దరఖాస్తులు & సంపాదన",
+    myWorkLookupLabel: "మీ దరఖాస్తులను చూడటానికి 10 అంకెల మొబైల్ నంబర్ నమోదు చేయండి",
+    btnFindMyApps: "నా పనులు చూడు",
+    noAppsYet: "ఈ నంబర్‌లో దరఖాస్తులు లేవు. 1 క్లిక్‌లో దరఖాస్తు చేయండి!",
+    statusApplied: "దరఖాస్తు చేశారు",
+    statusHired: "పనికి ఎంపికయ్యారు",
+    statusCompleted: "పూర్తయింది & చెల్లించబడింది",
+    statusDeclined: "ఎంపిక కాలేదు",
+    applicantsModalTitle: "దరఖాస్తు చేసిన కార్మికులు",
+    noApplicantsYet: "ఇంకా ఎవరూ దరఖాస్తు చేయలేదు.",
+    btnHireWorker: "పనికి తీసుకోండి",
+    btnMarkDone: "పూర్తయింది అని గుర్తించు",
+    availableWorkersTitle: "ఈరోజు పనికి సిద్ధంగా ఉన్న కార్మికులు",
+    availableWorkersDesc: "తాపీ మేస్త్రి లేదా కూలీకి నేరుగా కాల్ చేయండి.",
+    yearsExp: "సం. అనుభవం",
+    availableTodayBadge: "ఈరోజు సిద్ధం",
+    toastJobPosted: "పని పోస్ట్ చేయబడింది!",
+    toastApplied: "దరఖాస్తు పంపబడింది!",
+    toastWorkerSaved: "మీ కార్డు లైవ్ అయింది!",
+    toastHired: "కార్మికుడిని ఎంపిక చేశారు!",
+    toastSpeechUnsupported: "ఈ బ్రౌజర్‌లో వాయిస్ సదుపాయం లేదు.",
+    heroSpeakText: "అప్నావర్క్‌కు స్వాగతం. రోజుకు 500 నుండి 1000 రూపాయల కూలితో నిర్మాణ పనులు అందుబాటులో ఉన్నాయి.",
+    btnDelete: "తొలగించు",
+    confirmDeleteTitle: "జాబితాను తొలగించు (Owner)",
+    confirmDeleteJob: "మీరు ఖచ్చితంగా ఈ పని పోస్ట్‌ను తొలగించాలనుకుంటున్నారా?",
+    confirmDeleteWorker: "మీరు ఖచ్చితంగా ఈ కార్మిక కార్డును తొలగించాలనుకుంటున్నారా?",
+    confirmDeleteApp: "మీరు ఖచ్చితంగా ఈ దరఖాస్తును తొలగించాలనుకుంటున్నారా?",
+    btnCancel: "రద్దు చేయి",
+    btnConfirmDelete: "అవును, తొలగించు",
+    toastDeleted: "విజయవంతంగా తొలగించబడింది.",
+    filterAllWorkers: "అందరు కార్మికులు",
+    filterAvailableNow: "ఆన్‌లైన్ / ఈరోజు సిద్ధం",
+    filterBusyWorkers: "బిజీ (పనిలో ఉన్నారు)",
+    statusAvailableNow: "ఆన్‌లైన్ • ఈరోజు సిద్ధం",
+    statusBusy: "బిజీ • పనిలో ఉన్నారు",
+    availableFromLabel: "ఎప్పటి నుండి అందుబాటులో",
+    btnGoOnline: "ఆన్‌లైన్ రండి (సిద్ధం)",
+    btnSetBusy: "బిజీగా గుర్తించు",
+    btnCallBookLater: "తర్వాత బుక్ చేయడానికి కాల్",
+    labelAvailabilityStatus: "ప్రస్తుత అందుబాటు",
+    optionAvailableNow: "ఈరోజు సిద్ధం (తక్షణం)",
+    optionCurrentlyBusy: "ప్రస్తుతం బిజీ (తదుపరి సమయం ఎంచుకోండి)",
+    busyModalTitle: "తదుపరి పనికి ఎప్పుడు ఖాళీగా ఉంటారు?",
+    busyModalDesc: "కాంట్రాక్టర్లు మిమ్మల్ని బుక్ చేసుకోవడానికి మీ తదుపరి ఖాళీ సమయాన్ని ఎంచుకోండి.",
+    presetTomorrow: "రేపు ఉదయం 8:00",
+    presetIn2Days: "2 రోజుల్లో",
+    presetNextWeek: "వచ్చే వారం",
+    labelCustomDate: "లేదా తేదీ ఎంచుకోండి",
+    labelTimeSlot: "సమయం",
+    timeMorning: "ఉదయం (8:00 AM)",
+    timeAfternoon: "మధ్యాహ్నం (2:00 PM)",
+    timeEvening: "సాయంత్రం (6:00 PM)",
+    btnSaveAvailability: "స్థితిని సేవ్ చేయండి",
+    toastAvailabilityUpdated: "అందుబాటు స్థితి నవీకరించబడింది!",
+    emptyWorkersTitle: "ఈ స్థితిలో కార్మికులు లేరు",
+    emptyWorkersDesc: "'అందరు కార్మికులు' ఎంచుకోండి.",
+    btnLoginRole: "లాగిన్: కార్మికుడు / కస్టమర్",
+    btnSwitchAccount: "మార్చండి / లాగౌట్",
+    rolePromptTitle: "మీ పాత్రను ఎంచుకోండి:",
+    btnLoginWorker: "కార్మికుడు / మేస్త్రి లాగిన్",
+    btnLoginCustomer: "కస్టమర్ / కాంట్రాక్టర్ లాగిన్",
+    roleWorkerBanner: "కార్మిక మోడ్ — మీ అందుబాటును (Online/Busy) మార్చుకోండి",
+    roleCustomerBanner: "కస్టమర్ మోడ్ — కార్మికుల అందుబాటును చూడండి (చూడటానికి మాత్రమే) & పని పోస్ట్ చేయండి",
+    roleGuestHint: "గెస్ట్ వ్యూ. మీ అందుబాటును మార్చడానికి కార్మికుడిగా లాగిన్ చేయండి.",
+    authModalTitle: "అప్నావర్క్‌లోకి లాగిన్ చేయండి",
+    authModalDesc: "పాస్‌వర్డ్ అవసరం లేదు. మీ పాత్ర, పేరు & 10 అంకెల మొబైల్ నమోదు చేయండి.",
+    authRoleWorkerTitle: "కార్మికుడు / మేస్త్రి",
+    authRoleWorkerSub: "మీ Online/Busy స్థితిని మార్చుకోండి & పనికి దరఖాస్తు చేయండి",
+    authRoleCustomerTitle: "కస్టమర్ / కాంట్రాక్టర్",
+    authRoleCustomerSub: "కార్మికుల అందుబాటును చూడండి & పని పోస్ట్ చేయండి",
+    btnContinueAuth: "కొనసాగండి",
+    yourCardBadge: "మీ కార్డు",
+    yourJobBadge: "మీరు పోస్ట్ చేసినది",
+    readOnlyCustomerNote: "చూడటానికి మాత్రమే: కార్మికుడు మాత్రమే తన అందుబాటును మార్చగలరు",
+    toastLoggedInWorker: "కార్మికుడిగా లాగిన్ అయ్యారు!",
+    toastLoggedInCustomer: "కస్టమర్‌గా లాగిన్ అయ్యారు!",
+    toastLoggedOut: "గెస్ట్ వ్యూకు మారారు.",
+    customerCannotCreateCard: "కార్మిక కార్డు కోసం కార్మికుడిగా లాగిన్ చేయండి.",
+    workerCannotPostJob: "పని పోస్ట్ చేయడానికి కస్టమర్‌గా లాగిన్ చేయండి.",
+  },
+};
+
+function t(lang, key) {
+  return (TRANSLATIONS[lang] && TRANSLATIONS[lang][key]) || TRANSLATIONS.en[key] || key;
+}
+
+function getTradeLabel(lang, tradeKey) {
+  const entry = TRADES[tradeKey];
+  if (!entry) return tradeKey;
+  return entry[lang] || entry.en;
+}
+
+function getTradeIcon(tradeKey) {
+  return (TRADES[tradeKey] && TRADES[tradeKey].icon) || "🛠️";
+}
+
+function getPerkLabel(lang, perkKey) {
+  const entry = PERKS[perkKey];
+  if (!entry) return perkKey;
+  return `${entry.icon} ${entry[lang] || entry.en}`;
+}
+
+
+const state = {
+  lang: localStorage.getItem("apnawork_lang") || localStorage.getItem("kaamsetu_lang") || "en",
+  activeTab: "find-work",
+  jobs: [],
+  workers: [],
+  myApplications: [],
+  appliedJobIds: new Set(JSON.parse(localStorage.getItem("apnawork_applied_ids") || localStorage.getItem("kaamsetu_applied_ids") || "[]")),
+  workerProfile: JSON.parse(localStorage.getItem("apnawork_worker") || localStorage.getItem("kaamsetu_worker") || "{}"),
+  filters: {
+    trade: "all",
+    city: "all",
+    minWage: "",
+    maxWage: "",
+    q: "",
+  },
+  speakingId: null,
+  pendingDelete: null,
+  workerStatusFilter: "all",
+  user: JSON.parse(localStorage.getItem("apnawork_user") || '{"role":null,"name":"","phone":""}'),
+};
+
+const $ = (id) => document.getElementById(id);
+
+function escapeHtml(str) {
+  return String(str ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function showToast(msg) {
+  const toast = $("toast");
+  toast.textContent = msg;
+  toast.classList.remove("hidden");
+  clearTimeout(showToast._timer);
+  showToast._timer = setTimeout(() => {
+    toast.classList.add("hidden");
+  }, 3400);
+}
+
+const STANDALONE_SEED = {"jobs": [{"id": 12, "trade": "mason", "title_en": "Brickwork & Wall Plaster Mason (Raj Mistri)", "title_hi": "ईंट चिनाई और प्लास्टर के लिए राज मिस्त्री", "daily_wage": 950, "workers_needed": 3, "location": "Andheri East, Near Metro", "city": "Mumbai", "shift_time": "8:00 AM - 5:00 PM", "start_when": "today", "payment_mode": "Same-day Cash / UPI", "perks": ["tea_lunch", "tools_provided"], "contractor_name": "Ramesh Patil", "contractor_phone": "9820112233", "description": "Urgent residential building wall plastering and brick masonry work. Daily cash or UPI settlement at 5 PM.", "verified": true, "status": "open", "created_at": "2026-12-05T19:44:28.985663"}, {"id": 13, "trade": "helper", "title_en": "Construction Site Helper (Majdoor)", "title_hi": "निर्माण स्थल के लिए मजदूर / हेल्पर", "daily_wage": 550, "workers_needed": 5, "location": "Wakad, Hinjewadi Phase 1", "city": "Pune", "shift_time": "8:30 AM - 5:30 PM", "start_when": "today", "payment_mode": "Daily Cash at 5:30 PM", "perks": ["tea_lunch", "water_shade"], "contractor_name": "Suresh Deshmukh", "contractor_phone": "9850445566", "description": "Carrying bricks, cement mixing, and assisting masons on site. Safe site with drinking water and afternoon tea.", "verified": true, "status": "open", "created_at": "2026-12-05T19:44:28.985663"}, {"id": 14, "trade": "tile_setter", "title_en": "Floor & Bathroom Tile Setter (Tile Mistri)", "title_hi": "फर्श और बाथरूम टाइल्स लगाने के लिए मिस्त्री", "daily_wage": 1000, "workers_needed": 2, "location": "Sector 62, Noida", "city": "Delhi NCR", "shift_time": "9:00 AM - 6:00 PM", "start_when": "tomorrow", "payment_mode": "Daily UPI / Cash", "perks": ["tools_provided", "travel_allowance"], "contractor_name": "Vikram Sharma", "contractor_phone": "9811778899", "description": "2BHK apartment bathroom & kitchen vitrified tile fitting. Must bring plumb line and basic hand tools; cutter provided.", "verified": true, "status": "open", "created_at": "2026-12-05T19:44:28.985663"}, {"id": 15, "trade": "painter", "title_en": "Interior Wall Putty & Primer Painter", "title_hi": "पुट्टी और प्राइमर पेंटिंग के लिए पेंटर", "daily_wage": 800, "workers_needed": 2, "location": "Indiranagar 100ft Road", "city": "Bengaluru", "shift_time": "8:30 AM - 5:00 PM", "start_when": "today", "payment_mode": "Daily Cash / PhonePe", "perks": ["tea_lunch"], "contractor_name": "Mahesh Gowda", "contractor_phone": "9845001122", "description": "Interior scraping, Birla putty two coats, and primer work for a 3-floor house. Clean indoor work.", "verified": true, "status": "open", "created_at": "2026-12-05T19:44:28.985663"}, {"id": 16, "trade": "bar_bender", "title_en": "Steel Rebar & Shuttering Worker (Sariya Mistri)", "title_hi": "सरिया बांधने और शटरिंग के लिए कारीगर", "daily_wage": 900, "workers_needed": 4, "location": "Gachibowli Circle", "city": "Hyderabad", "shift_time": "8:00 AM - 5:00 PM", "start_when": "tomorrow", "payment_mode": "Same-day Cash", "perks": ["stay_available", "tea_lunch"], "contractor_name": "Venkatesh Rao", "contractor_phone": "9848990011", "description": "Slab beam steel tying and centering shuttering work for commercial complex. Free shared room available near site.", "verified": true, "status": "open", "created_at": "2026-12-05T19:44:28.985663"}, {"id": 17, "trade": "plumber", "title_en": "CPVC Pipe Fitting & Sanitary Plumber", "title_hi": "पाइप फिटिंग और नल मरम्मत प्लंबर", "daily_wage": 850, "workers_needed": 1, "location": "T. Nagar, Usman Road", "city": "Chennai", "shift_time": "9:00 AM - 5:30 PM", "start_when": "today", "payment_mode": "Daily Cash / GPay", "perks": ["tools_provided"], "contractor_name": "Karthik Subramanian", "contractor_phone": "9840332211", "description": "Bathroom pipeline installation and tap fitting in newly built flat. Immediate joining.", "verified": true, "status": "open", "created_at": "2026-12-05T19:44:28.985663"}, {"id": 18, "trade": "carpenter", "title_en": "Door Frame & Shuttering Carpenter (Badhai)", "title_hi": "चौखट और शटरिंग के लिए बढ़ई / कारपेंटर", "daily_wage": 900, "workers_needed": 2, "location": "Salt Lake Sector V", "city": "Kolkata", "shift_time": "8:30 AM - 5:30 PM", "start_when": "tomorrow", "payment_mode": "Daily Cash / UPI", "perks": ["tea_lunch", "tools_provided"], "contractor_name": "Subrata Banerjee", "contractor_phone": "9830556677", "description": "Wooden door frame installation and plywood shuttering alignment.", "verified": true, "status": "open", "created_at": "2026-12-05T19:44:28.985663"}, {"id": 19, "trade": "helper", "title_en": "Cement Mixing & Material Loader (Beldar)", "title_hi": "सीमेंट मसाला बनाने और सामान उठाने का काम", "daily_wage": 600, "workers_needed": 4, "location": "Malviya Nagar", "city": "Jaipur", "shift_time": "8:00 AM - 4:30 PM", "start_when": "today", "payment_mode": "Daily Cash", "perks": ["water_shade", "tea_lunch"], "contractor_name": "Mahendra Singh", "contractor_phone": "9829110022", "description": "Half-month ongoing residential renovation. Guaranteed ₹600 paid every evening at 4:30 PM.", "verified": true, "status": "open", "created_at": "2026-12-05T19:44:28.985663"}, {"id": 20, "trade": "electrician", "title_en": "House Concealed Wiring Electrician", "title_hi": "मकान वायरिंग और बोर्ड फिटिंग इलेक्ट्रीशियन", "daily_wage": 850, "workers_needed": 2, "location": "Kothrud Depot", "city": "Pune", "shift_time": "9:00 AM - 6:00 PM", "start_when": "tomorrow", "payment_mode": "Daily UPI / Cash", "perks": ["travel_allowance"], "contractor_name": "Prakash Kulkarni", "contractor_phone": "9822334455", "description": "Conduit pipe laying and modular switchboard wiring for 4 flats.", "verified": true, "status": "open", "created_at": "2026-12-05T19:44:28.985663"}, {"id": 21, "trade": "mason", "title_en": "Boundary Wall Stone & Brick Mason", "title_hi": "बाउंड्री वॉल चिनाई के लिए राज मिस्त्री", "daily_wage": 750, "workers_needed": 2, "location": "Bopal Cross Road", "city": "Ahmedabad", "shift_time": "8:00 AM - 5:00 PM", "start_when": "today", "payment_mode": "Daily Cash", "perks": ["water_shade", "tea_lunch"], "contractor_name": "Harish Patel", "contractor_phone": "9825667788", "description": "Compound wall brickwork and pointing work for plot. 10 days guaranteed work.", "verified": true, "status": "open", "created_at": "2026-12-05T19:44:28.985663"}], "workers": [{"id": 9, "name": "Ramkumar Yadav", "phone": "9711223344", "trade": "mason", "expected_wage": 900, "city": "Mumbai", "area": "Andheri / Jogeshwari", "experience_years": 8, "available_today": true, "languages": "Hindi, Marathi", "created_at": "2026-12-05T19:44:28.985979", "availability_status": "available", "available_from": ""}, {"id": 10, "name": "Shankar Bhosale", "phone": "9765443322", "trade": "helper", "expected_wage": 550, "city": "Pune", "area": "Wakad / Pimpri", "experience_years": 3, "available_today": true, "languages": "Marathi, Hindi", "created_at": "2026-12-05T19:44:28.985979", "availability_status": "available", "available_from": ""}, {"id": 11, "name": "Babulal Verma", "phone": "9812334455", "trade": "tile_setter", "expected_wage": 950, "city": "Delhi NCR", "area": "Noida / Ghaziabad", "experience_years": 10, "available_today": true, "languages": "Hindi", "created_at": "2026-12-05T19:44:28.985979", "availability_status": "available", "available_from": ""}, {"id": 12, "name": "Muthu Selvam", "phone": "9841556677", "trade": "plumber", "expected_wage": 850, "city": "Chennai", "area": "T. Nagar / Guindy", "experience_years": 6, "available_today": true, "languages": "Tamil, Hindi", "created_at": "2026-12-05T19:44:28.985979", "availability_status": "available", "available_from": ""}, {"id": 13, "name": "Tapas Mondal", "phone": "9831667788", "trade": "painter", "expected_wage": 750, "city": "Kolkata", "area": "Salt Lake / Howrah", "experience_years": 5, "available_today": true, "languages": "Bengali, Hindi", "created_at": "2026-12-05T19:44:28.985979", "availability_status": "available", "available_from": ""}, {"id": 14, "name": "Srinu Naik", "phone": "9849778899", "trade": "bar_bender", "expected_wage": 900, "city": "Hyderabad", "area": "Gachibowli / Madhapur", "experience_years": 7, "available_today": true, "languages": "Telugu, Hindi", "created_at": "2026-12-05T19:44:28.985979", "availability_status": "available", "available_from": ""}], "applications": []};
+
+function loadStandaloneDb() {
+  const raw = localStorage.getItem("apnawork_standalone_db_v1");
+  if (raw) {
+    try {
+      return JSON.parse(raw);
+    } catch (e) {}
+  }
+  const fresh = JSON.parse(JSON.stringify(STANDALONE_SEED));
+  localStorage.setItem("apnawork_standalone_db_v1", JSON.stringify(fresh));
+  return fresh;
+}
+
+function saveStandaloneDb(db) {
+  localStorage.setItem("apnawork_standalone_db_v1", JSON.stringify(db));
+}
+
+function nextId(items) {
+  return items.reduce((max, item) => Math.max(max, Number(item.id) || 0), 0) + 1;
+}
+
+async function apiFetch(url, options = {}) {
+  const method = (options.method || "GET").toUpperCase();
+  const body = options.body ? JSON.parse(options.body) : null;
+  const role = state.user && state.user.role ? state.user.role : "";
+  const phone = state.user && state.user.phone ? state.user.phone : "";
+  const [path, queryStr] = url.split("?");
+  const params = new URLSearchParams(queryStr || "");
+  const db = loadStandaloneDb();
+
+  if (path === "/api/jobs" && method === "GET") {
+    const trade = params.get("trade") || "all";
+    const city = params.get("city") || "all";
+    const minWage = params.get("min_wage") || "";
+    const maxWage = params.get("max_wage") || "";
+    const q = (params.get("q") || "").trim().toLowerCase();
+
+    const jobs = db.jobs
+      .slice()
+      .sort((a, b) => b.id - a.id)
+      .map((j) => ({
+        ...j,
+        applicant_count: db.applications.filter((a) => a.job_id === j.id).length,
+      }))
+      .filter((job) => {
+        if (trade !== "all" && job.trade !== trade) return false;
+        if (city !== "all" && job.city.toLowerCase() !== city.toLowerCase()) return false;
+        if (minWage && job.daily_wage < Number(minWage)) return false;
+        if (maxWage && job.daily_wage > Number(maxWage)) return false;
+        if (q) {
+          const hay = [job.title_en, job.title_hi, job.location, job.city, job.trade, job.description, job.contractor_name].join(" ").toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+    return { jobs };
+  }
+
+  if (path === "/api/jobs" && method === "POST") {
+    const digits = String(body.contractor_phone || "").replace(/\D/g, "");
+    if (!body.trade || !body.title || !body.location || !body.city || !body.contractor_name || digits.length < 10) {
+      throw new Error("Please fill all required job fields and a valid 10-digit phone number");
+    }
+    const job = {
+      id: nextId(db.jobs),
+      trade: body.trade,
+      title_en: body.title,
+      title_hi: body.title,
+      daily_wage: Number(body.daily_wage),
+      workers_needed: Math.max(1, Number(body.workers_needed || 1)),
+      location: body.location,
+      city: body.city,
+      shift_time: body.shift_time || "8:00 AM - 5:00 PM",
+      start_when: body.start_when || "today",
+      payment_mode: body.payment_mode || "Daily Cash / UPI",
+      perks: Array.isArray(body.perks) ? body.perks : [],
+      contractor_name: body.contractor_name,
+      contractor_phone: digits.slice(-10),
+      description: body.description || "",
+      verified: true,
+      status: "open",
+      created_at: new Date().toISOString(),
+    };
+    db.jobs.push(job);
+    saveStandaloneDb(db);
+    return { job: { ...job, applicant_count: 0 } };
+  }
+
+  if (path.startsWith("/api/jobs/") && method === "DELETE") {
+    const id = Number(path.split("/api/jobs/")[1]);
+    const idx = db.jobs.findIndex((j) => j.id === id);
+    if (idx === -1) throw new Error("Job not found");
+    if (role !== "customer" || phone !== db.jobs[idx].contractor_phone) {
+      throw new Error("Only the owner can delete this job");
+    }
+    db.jobs.splice(idx, 1);
+    db.applications = db.applications.filter((a) => a.job_id !== id);
+    saveStandaloneDb(db);
+    return { deleted: true, id };
+  }
+
+  if (path === "/api/applications" && method === "GET") {
+    const filterPhone = (params.get("phone") || "").replace(/\D/g, "").slice(-10);
+    const filterJobId = params.get("job_id");
+    const applications = db.applications
+      .slice()
+      .sort((a, b) => b.id - a.id)
+      .filter((a) => {
+        if (filterPhone && a.worker_phone !== filterPhone) return false;
+        if (filterJobId && a.job_id !== Number(filterJobId)) return false;
+        return true;
+      })
+      .map((a) => {
+        const job = db.jobs.find((j) => j.id === a.job_id) || {};
+        return {
+          ...a,
+          title_en: job.title_en || "",
+          title_hi: job.title_hi || "",
+          daily_wage: job.daily_wage || 0,
+          city: job.city || "",
+          location: job.location || "",
+          trade: job.trade || a.worker_skill,
+          contractor_name: job.contractor_name || "",
+          contractor_phone: job.contractor_phone || "",
+        };
+      });
+    return { applications };
+  }
+
+  if (path === "/api/applications" && method === "POST") {
+    const job = db.jobs.find((j) => j.id === Number(body.job_id));
+    if (!job) throw new Error("Job not found");
+    const digits = String(body.worker_phone || "").replace(/\D/g, "");
+    if (!body.worker_name || digits.length < 10) {
+      throw new Error("Worker name and 10-digit mobile number are required");
+    }
+    const cleanPhone = digits.slice(-10);
+    if (db.applications.some((a) => a.job_id === job.id && a.worker_phone === cleanPhone)) {
+      throw new Error("You have already applied for this job");
+    }
+    const app = {
+      id: nextId(db.applications),
+      job_id: job.id,
+      worker_name: body.worker_name,
+      worker_phone: cleanPhone,
+      worker_skill: body.worker_skill || job.trade,
+      experience_years: Number(body.experience_years || 1),
+      note: body.note || "",
+      status: "applied",
+      created_at: new Date().toISOString(),
+    };
+    db.applications.push(app);
+    saveStandaloneDb(db);
+    return { application: app };
+  }
+
+  if (path.startsWith("/api/applications/") && method === "PATCH") {
+    const id = Number(path.split("/api/applications/")[1]);
+    const app = db.applications.find((a) => a.id === id);
+    if (!app) throw new Error("Application not found");
+    const job = db.jobs.find((j) => j.id === app.job_id);
+    if (role !== "customer" || !job || phone !== job.contractor_phone) {
+      throw new Error("Only the customer who posted this job can hire or update applicants");
+    }
+    app.status = body.status;
+    saveStandaloneDb(db);
+    return { application: app };
+  }
+
+  if (path.startsWith("/api/applications/") && method === "DELETE") {
+    const id = Number(path.split("/api/applications/")[1]);
+    const idx = db.applications.findIndex((a) => a.id === id);
+    if (idx === -1) throw new Error("Application not found");
+    if (role !== "worker" || phone !== db.applications[idx].worker_phone) {
+      throw new Error("Only the owner can delete this application");
+    }
+    db.applications.splice(idx, 1);
+    saveStandaloneDb(db);
+    return { deleted: true, id };
+  }
+
+  if (path === "/api/workers" && method === "GET") {
+    const workers = db.workers
+      .slice()
+      .sort((a, b) => Number(b.available_today) - Number(a.available_today) || b.id - a.id);
+    return { workers };
+  }
+
+  if (path === "/api/workers" && method === "POST") {
+    const digits = String(body.phone || "").replace(/\D/g, "");
+    if (!body.name || !body.trade || !body.city || !body.area || digits.length < 10) {
+      throw new Error("Please fill name, valid 10-digit phone, skill, city, and area");
+    }
+    const availabilityStatus = body.availability_status || "available";
+    const availableFrom = availabilityStatus === "busy" ? (body.available_from || "").trim() : "";
+    if (availabilityStatus === "busy" && !availableFrom) {
+      throw new Error("Please specify when you will be available next");
+    }
+    const worker = {
+      id: nextId(db.workers),
+      name: body.name,
+      phone: digits.slice(-10),
+      trade: body.trade,
+      expected_wage: Number(body.expected_wage || 700),
+      city: body.city,
+      area: body.area,
+      experience_years: Number(body.experience_years || 2),
+      available_today: availabilityStatus === "available",
+      availability_status: availabilityStatus,
+      available_from: availableFrom,
+      languages: body.languages || "Hindi",
+      created_at: new Date().toISOString(),
+    };
+    db.workers.push(worker);
+    saveStandaloneDb(db);
+    return { worker };
+  }
+
+  if (path.startsWith("/api/workers/") && method === "PATCH") {
+    const id = Number(path.split("/api/workers/")[1].split("/")[0]);
+    const worker = db.workers.find((w) => w.id === id);
+    if (!worker) throw new Error("Worker card not found");
+    if (role !== "worker" || phone !== worker.phone) {
+      throw new Error("Only the worker who owns this card can edit availability");
+    }
+    const status = body.availability_status;
+    if (status === "busy" && !(body.available_from || "").trim()) {
+      throw new Error("Please select when you will be available next");
+    }
+    worker.availability_status = status;
+    worker.available_today = status === "available";
+    worker.available_from = status === "busy" ? body.available_from.trim() : "";
+    saveStandaloneDb(db);
+    return { worker };
+  }
+
+  if (path.startsWith("/api/workers/") && method === "DELETE") {
+    const id = Number(path.split("/api/workers/")[1]);
+    const idx = db.workers.findIndex((w) => w.id === id);
+    if (idx === -1) throw new Error("Worker card not found");
+    if (role !== "worker" || phone !== db.workers[idx].phone) {
+      throw new Error("Only the owner can delete this worker card");
+    }
+    db.workers.splice(idx, 1);
+    saveStandaloneDb(db);
+    return { deleted: true, id };
+  }
+
+  throw new Error("Unsupported action: " + method + " " + path);
+}
+
+/* -------------------- ROLE / PERSPECTIVE AUTH -------------------- */
+
+function renderRoleBar() {
+  const bar = $("roleBar");
+  const role = state.user.role;
+  bar.classList.remove("role-worker", "role-customer");
+
+  const authTopText = $("btnAuthTop").querySelector("[data-i18n]");
+  if (role === "worker") {
+    bar.classList.add("role-worker");
+    bar.innerHTML = `
+      <div class="role-info">
+        <strong>👷 ${escapeHtml(state.user.name)} (${escapeHtml(state.user.phone)})</strong>
+        <small>${escapeHtml(t(state.lang, "roleWorkerBanner"))}</small>
+      </div>
+      <div class="role-actions">
+        <button type="button" class="btn btn-outline btn-sm" id="btnSwitchToCustomer">🏗️ ${escapeHtml(t(state.lang, "btnLoginCustomer"))}</button>
+        <button type="button" class="btn btn-outline btn-sm" id="btnLogoutRole">${escapeHtml(t(state.lang, "btnSwitchAccount"))}</button>
+      </div>
+    `;
+    authTopText.textContent = `${state.user.name}`;
+    $("btnRegisterTop").classList.remove("hidden");
+    $("btnOpenWorkerModal").classList.remove("hidden");
+    $("btnPostJobTop").classList.add("hidden");
+  } else if (role === "customer") {
+    bar.classList.add("role-customer");
+    bar.innerHTML = `
+      <div class="role-info">
+        <strong>🏗️ ${escapeHtml(state.user.name)} (${escapeHtml(state.user.phone)})</strong>
+        <small>${escapeHtml(t(state.lang, "roleCustomerBanner"))}</small>
+      </div>
+      <div class="role-actions">
+        <button type="button" class="btn btn-outline btn-sm" id="btnSwitchToWorker">👷 ${escapeHtml(t(state.lang, "btnLoginWorker"))}</button>
+        <button type="button" class="btn btn-outline btn-sm" id="btnLogoutRole">${escapeHtml(t(state.lang, "btnSwitchAccount"))}</button>
+      </div>
+    `;
+    authTopText.textContent = `${state.user.name}`;
+    $("btnRegisterTop").classList.add("hidden");
+    $("btnOpenWorkerModal").classList.add("hidden");
+    $("btnPostJobTop").classList.remove("hidden");
+  } else {
+    bar.innerHTML = `
+      <div class="role-info">
+        <strong>👤 ${escapeHtml(t(state.lang, "rolePromptTitle"))}</strong>
+        <small>${escapeHtml(t(state.lang, "roleGuestHint"))}</small>
+      </div>
+      <div class="role-actions">
+        <button type="button" class="btn btn-emerald btn-sm" id="btnQuickWorkerLogin">👷 ${escapeHtml(t(state.lang, "btnLoginWorker"))}</button>
+        <button type="button" class="btn btn-primary btn-sm" id="btnQuickCustomerLogin">🏗️ ${escapeHtml(t(state.lang, "btnLoginCustomer"))}</button>
+      </div>
+    `;
+    authTopText.textContent = t(state.lang, "btnLoginRole");
+    $("btnRegisterTop").classList.remove("hidden");
+    $("btnOpenWorkerModal").classList.remove("hidden");
+    $("btnPostJobTop").classList.remove("hidden");
+  }
+
+  $("btnQuickWorkerLogin")?.addEventListener("click", () => openAuthModal("worker"));
+  $("btnQuickCustomerLogin")?.addEventListener("click", () => openAuthModal("customer"));
+  $("btnSwitchToCustomer")?.addEventListener("click", () => openAuthModal("customer"));
+  $("btnSwitchToWorker")?.addEventListener("click", () => openAuthModal("worker"));
+  $("btnLogoutRole")?.addEventListener("click", logoutUser);
+}
+
+function selectAuthRoleCard(role) {
+  document.querySelectorAll("[data-role-card]").forEach((card) => {
+    const active = card.dataset.roleCard === role;
+    card.classList.toggle("selected", active);
+    const radio = card.querySelector('input[type="radio"]');
+    if (radio) radio.checked = active;
+  });
+}
+
+function openAuthModal(defaultRole = "worker") {
+  selectAuthRoleCard(defaultRole);
+  if (state.user.name) $("authName").value = state.user.name;
+  if (state.user.phone) $("authPhone").value = state.user.phone;
+  $("authModal").classList.remove("hidden");
+}
+
+function syncUserForms() {
+  if (state.user.role === "worker") {
+    $("workerName").value = state.user.name;
+    $("workerPhone").value = state.user.phone;
+    $("regName").value = state.user.name;
+    $("regPhone").value = state.user.phone;
+    $("lookupPhone").value = state.user.phone;
+    lookupMyApplications(state.user.phone);
+  } else if (state.user.role === "customer") {
+    $("contractorName").value = state.user.name;
+    $("contractorPhone").value = state.user.phone;
+  }
+}
+
+function handleAuthSubmit(e) {
+  e.preventDefault();
+  const role = document.querySelector('input[name="authRole"]:checked')?.value || "worker";
+  const name = $("authName").value.trim();
+  const phone = $("authPhone").value.replace(/\D/g, "").slice(-10);
+  if (!name || phone.length < 10) {
+    showToast("Please enter your name and valid 10-digit mobile number.");
+    return;
+  }
+
+  state.user = { role, name, phone };
+  localStorage.setItem("apnawork_user", JSON.stringify(state.user));
+  if (role === "worker") {
+    state.workerProfile = { ...state.workerProfile, name, phone };
+    localStorage.setItem("apnawork_worker", JSON.stringify(state.workerProfile));
+  }
+
+  closeModal("authModal");
+  syncUserForms();
+  renderRoleBar();
+  renderJobs();
+  renderWorkers();
+  renderMyApplications();
+  showToast(t(state.lang, role === "worker" ? "toastLoggedInWorker" : "toastLoggedInCustomer"));
+  if (role === "worker") {
+    switchTab("workers-list");
+  }
+}
+
+function logoutUser() {
+  state.user = { role: null, name: "", phone: "" };
+  localStorage.setItem("apnawork_user", JSON.stringify(state.user));
+  renderRoleBar();
+  renderJobs();
+  renderWorkers();
+  renderMyApplications();
+  showToast(t(state.lang, "toastLoggedOut"));
+}
+
+/* -------------------- LANGUAGE & VOICE -------------------- */
+
+function renderLanguagePills() {
+  const container = $("langPills");
+  container.innerHTML = LANGUAGES.map(
+    (l) => `
+      <button
+        type="button"
+        class="lang-pill ${l.code === state.lang ? "active" : ""}"
+        data-lang="${l.code}"
+      >${escapeHtml(l.native)}</button>
+    `
+  ).join("");
+
+  container.querySelectorAll(".lang-pill").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      setLanguage(btn.dataset.lang);
+    });
+  });
+}
+
+function setLanguage(langCode) {
+  state.lang = langCode;
+  localStorage.setItem("apnawork_lang", langCode);
+  document.documentElement.lang = langCode;
+  stopSpeech();
+  applyStaticTranslations();
+  renderLanguagePills();
+  renderRoleBar();
+  renderTradeChips();
+  populateSelects();
+  renderJobs();
+  renderWorkers();
+  renderMyApplications();
+}
+
+function applyStaticTranslations() {
+  $("brandName").textContent = t(state.lang, "brandName");
+  $("brandTagline").textContent = t(state.lang, "brandTagline");
+  $("searchInput").placeholder = t(state.lang, "searchPlaceholder");
+  $("jobTitle").placeholder = t(state.lang, "placeholderJobTitle");
+  $("jobLocation").placeholder = t(state.lang, "placeholderLocation");
+  $("workerName").placeholder = t(state.lang, "placeholderName");
+  $("workerPhone").placeholder = t(state.lang, "placeholderMobile");
+  $("workerNote").placeholder = t(state.lang, "placeholderNote");
+  $("regName").placeholder = t(state.lang, "placeholderName");
+  $("regPhone").placeholder = t(state.lang, "placeholderMobile");
+  $("authName").placeholder = t(state.lang, "placeholderName");
+  $("authPhone").placeholder = t(state.lang, "placeholderMobile");
+
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    const key = el.getAttribute("data-i18n");
+    el.textContent = t(state.lang, key);
+  });
+}
+
+function stopSpeech() {
+  if ("speechSynthesis" in window) {
+    window.speechSynthesis.cancel();
+  }
+  state.speakingId = null;
+}
+
+function speakText(text, id = "hero") {
+  if (!("speechSynthesis" in window)) {
+    showToast(t(state.lang, "toastSpeechUnsupported"));
+    return;
+  }
+  if (state.speakingId === id) {
+    stopSpeech();
+    return;
+  }
+  stopSpeech();
+  const utter = new SpeechSynthesisUtterance(text);
+  const langMeta = LANGUAGES.find((l) => l.code === state.lang);
+  utter.lang = (langMeta && langMeta.speechLang) || "en-IN";
+  utter.rate = 0.95;
+  state.speakingId = id;
+  utter.onend = () => {
+    state.speakingId = null;
+  };
+  window.speechSynthesis.speak(utter);
+}
+
+/* -------------------- SELECTS & CHIPS -------------------- */
+
+function populateSelects() {
+  const tradeKeys = Object.keys(TRADES).filter((k) => k !== "all");
+  const tradeOptions = tradeKeys
+    .map((k) => `<option value="${k}">${TRADES[k].icon} ${escapeHtml(getTradeLabel(state.lang, k))}</option>`)
+    .join("");
+
+  const prevJobTrade = $("jobTrade").value;
+  $("jobTrade").innerHTML = tradeOptions;
+  if (prevJobTrade) $("jobTrade").value = prevJobTrade;
+
+  const prevWorkerSkill = $("workerSkill").value;
+  $("workerSkill").innerHTML = tradeOptions;
+  if (prevWorkerSkill) $("workerSkill").value = prevWorkerSkill;
+
+  const prevRegTrade = $("regTrade").value;
+  $("regTrade").innerHTML = tradeOptions;
+  if (prevRegTrade) $("regTrade").value = prevRegTrade;
+
+  // Perks checkboxes
+  const checkedPerks = new Set(
+    Array.from(document.querySelectorAll('#postJobPerks input[type="checkbox"]:checked')).map((i) => i.value)
+  );
+  $("postJobPerks").innerHTML = Object.keys(PERKS)
+    .map(
+      (k) => `
+      <label class="perk-check">
+        <input type="checkbox" name="perks" value="${k}" ${checkedPerks.has(k) ? "checked" : ""} />
+        <span>${escapeHtml(getPerkLabel(state.lang, k))}</span>
+      </label>
+    `
+    )
+    .join("");
+}
+
+function renderTradeChips() {
+  const container = $("tradeChips");
+  container.innerHTML = Object.keys(TRADES)
+    .map((key) => {
+      const active = state.filters.trade === key ? "active" : "";
+      return `
+        <button type="button" class="chip ${active}" data-trade="${key}">
+          <span>${TRADES[key].icon}</span>
+          <span>${escapeHtml(getTradeLabel(state.lang, key))}</span>
+        </button>
+      `;
+    })
+    .join("");
+
+  container.querySelectorAll(".chip").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      state.filters.trade = chip.dataset.trade;
+      renderTradeChips();
+      loadJobs();
+    });
+  });
+}
+
+function updateCityDropdown(jobs) {
+  const select = $("cityFilter");
+  const current = state.filters.city;
+  const cities = Array.from(new Set(jobs.map((j) => j.city).filter(Boolean))).sort();
+  select.innerHTML = `<option value="all">${escapeHtml(t(state.lang, "filterAllCities"))}</option>` +
+    cities.map((c) => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join("");
+  select.value = cities.includes(current) ? current : "all";
+}
+
+/* -------------------- JOBS FEED -------------------- */
+
+async function loadJobs() {
+  const params = new URLSearchParams();
+  if (state.filters.trade !== "all") params.set("trade", state.filters.trade);
+  if (state.filters.city !== "all") params.set("city", state.filters.city);
+  if (state.filters.minWage) params.set("min_wage", state.filters.minWage);
+  if (state.filters.maxWage) params.set("max_wage", state.filters.maxWage);
+  if (state.filters.q.trim()) params.set("q", state.filters.q.trim());
+
+  const data = await apiFetch(`/api/jobs?${params.toString()}`);
+  state.jobs = data.jobs || [];
+  if (state.filters.trade === "all" && state.filters.city === "all" && !state.filters.minWage && !state.filters.q) {
+    updateCityDropdown(state.jobs);
+  }
+  renderJobs();
+}
+
+function getJobDisplayTitle(job) {
+  if (state.lang === "hi" && job.title_hi) return job.title_hi;
+  return job.title_en || job.title_hi;
+}
+
+function renderJobs() {
+  const grid = $("jobsGrid");
+  const empty = $("jobsEmpty");
+
+  if (!state.jobs.length) {
+    grid.innerHTML = "";
+    empty.classList.remove("hidden");
+    return;
+  }
+  empty.classList.add("hidden");
+
+  grid.innerHTML = state.jobs
+    .map((job) => {
+      const title = getJobDisplayTitle(job);
+      const isApplied = state.appliedJobIds.has(job.id);
+      const isJobOwner = state.user.role === "customer" && state.user.phone === job.contractor_phone;
+      const countText = job.workers_needed === 1 ? t(state.lang, "workerNeededOne") : t(state.lang, "workersNeeded");
+      const startLabel = job.start_when === "tomorrow" ? t(state.lang, "startTomorrow") : t(state.lang, "startToday");
+      const perksHtml = (job.perks || [])
+        .map((p) => `<span class="perk-pill">${escapeHtml(getPerkLabel(state.lang, p))}</span>`)
+        .join("");
+
+      return `
+        <article class="job-card" data-job-id="${job.id}">
+          <div class="job-card-top">
+            <span class="job-trade-pill">
+              <span>${getTradeIcon(job.trade)}</span>
+              <span>${escapeHtml(getTradeLabel(state.lang, job.trade))}</span>
+            </span>
+            <span class="wage-badge">₹${job.daily_wage} ${escapeHtml(t(state.lang, "perDay"))}</span>
+          </div>
+
+          <h3 class="job-title">${escapeHtml(title)} ${isJobOwner ? `<span class="owner-badge">🏗️ ${escapeHtml(t(state.lang, "yourJobBadge"))}</span>` : ""}</h3>
+
+          <div class="job-meta">
+            <div class="job-meta-row">
+              <span>📍 <strong>${escapeHtml(job.location)}, ${escapeHtml(job.city)}</strong></span>
+            </div>
+            <div class="job-meta-row">
+              <span>⏰ ${escapeHtml(job.shift_time)}</span>
+              <span class="start-tag">${escapeHtml(startLabel)}</span>
+              ${job.verified ? `<span class="verified-tag">✔ ${escapeHtml(t(state.lang, "verifiedBadge"))}</span>` : ""}
+            </div>
+            <div class="job-meta-row">
+              <span>👷 ${job.workers_needed} ${escapeHtml(countText)}</span>
+              <span>•</span>
+              <span>💵 ${escapeHtml(job.payment_mode)}</span>
+            </div>
+            <div class="job-meta-row">
+              <span>👤 ${escapeHtml(t(state.lang, "contractorLabel"))}: ${escapeHtml(job.contractor_name)}</span>
+            </div>
+          </div>
+
+          ${job.description ? `<p class="job-desc">${escapeHtml(job.description)}</p>` : ""}
+
+          ${perksHtml ? `<div class="perks-row">${perksHtml}</div>` : ""}
+
+          <div class="job-actions">
+            <button type="button" class="btn-voice" data-speak-job="${job.id}" title="${escapeHtml(t(state.lang, "btnListenCard"))}">
+              🔊 ${escapeHtml(t(state.lang, "btnListenCard"))}
+            </button>
+            <a href="tel:${escapeHtml(job.contractor_phone)}" class="btn btn-outline btn-sm">
+              📞 ${escapeHtml(t(state.lang, "btnCallContractor"))}
+            </a>
+            <button type="button" class="btn btn-outline btn-sm" data-applicants-job="${job.id}">
+              👥 ${escapeHtml(t(state.lang, "btnViewApplicants"))} (${job.applicant_count || 0})
+            </button>
+            ${
+              isJobOwner
+                ? `<button type="button" class="btn btn-danger-outline btn-sm" data-delete-job="${job.id}">🗑️ ${escapeHtml(t(state.lang, "btnDelete"))}</button>`
+                : ""
+            }
+            <button
+              type="button"
+              class="btn ${isApplied ? "btn-emerald" : "btn-primary"} btn-apply"
+              data-apply-job="${job.id}"
+            >
+              ${isApplied ? `✓ ${escapeHtml(t(state.lang, "btnApplied"))}` : escapeHtml(t(state.lang, "btnApplyNow"))}
+            </button>
+          </div>
+        </article>
+      `;
+    })
+    .join("");
+
+  grid.querySelectorAll("[data-speak-job]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const id = Number(btn.dataset.speakJob);
+      const job = state.jobs.find((j) => j.id === id);
+      if (!job) return;
+      const msg = `${getTradeLabel(state.lang, job.trade)}. ${getJobDisplayTitle(job)}. ₹${job.daily_wage} ${t(state.lang, "perDay")}. ${job.location}, ${job.city}. ${job.payment_mode}.`;
+      speakText(msg, `job-${id}`);
+    });
+  });
+
+  grid.querySelectorAll("[data-apply-job]").forEach((btn) => {
+    btn.addEventListener("click", () => openApplyModal(Number(btn.dataset.applyJob)));
+  });
+
+  grid.querySelectorAll("[data-applicants-job]").forEach((btn) => {
+    btn.addEventListener("click", () => openApplicantsModal(Number(btn.dataset.applicantsJob)));
+  });
+
+  grid.querySelectorAll("[data-delete-job]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const id = Number(btn.dataset.deleteJob);
+      const job = state.jobs.find((j) => j.id === id);
+      if (!job) return;
+      openDeleteConfirm({
+        type: "job",
+        id,
+        previewHtml: `<strong>${getTradeIcon(job.trade)} ${escapeHtml(getJobDisplayTitle(job))}</strong><br /><span>₹${job.daily_wage} ${escapeHtml(t(state.lang, "perDay"))} • 📍 ${escapeHtml(job.location)}, ${escapeHtml(job.city)}</span>`,
+      });
+    });
+  });
+}
+
+/* -------------------- APPLY FLOW -------------------- */
+
+function openApplyModal(jobId) {
+  const job = state.jobs.find((j) => j.id === jobId);
+  if (!job) return;
+  $("applyJobId").value = jobId;
+  $("applyJobSummary").innerHTML = `
+    <strong>${getTradeIcon(job.trade)} ${escapeHtml(getJobDisplayTitle(job))}</strong><br />
+    <span>₹${job.daily_wage} ${escapeHtml(t(state.lang, "perDay"))} • 📍 ${escapeHtml(job.location)}, ${escapeHtml(job.city)}</span>
+  `;
+
+  if (state.workerProfile.name) $("workerName").value = state.workerProfile.name;
+  if (state.workerProfile.phone) $("workerPhone").value = state.workerProfile.phone;
+  $("workerSkill").value = state.workerProfile.skill || job.trade;
+
+  $("applyModal").classList.remove("hidden");
+}
+
+function closeModal(id) {
+  $(id).classList.add("hidden");
+}
+
+async function handleApplySubmit(e) {
+  e.preventDefault();
+  const jobId = Number($("applyJobId").value);
+  const payload = {
+    job_id: jobId,
+    worker_name: $("workerName").value.trim(),
+    worker_phone: $("workerPhone").value.trim(),
+    worker_skill: $("workerSkill").value,
+    experience_years: Number($("workerExp").value || 1),
+    note: $("workerNote").value.trim(),
+  };
+
+  try {
+    await apiFetch("/api/applications", {
+      method: "POST",
+      body: JSON.stringify(payload),
+    });
+
+    state.workerProfile = {
+      name: payload.worker_name,
+      phone: payload.worker_phone.replace(/\D/g, "").slice(-10),
+      skill: payload.worker_skill,
+    };
+    localStorage.setItem("apnawork_worker", JSON.stringify(state.workerProfile));
+    state.appliedJobIds.add(jobId);
+    localStorage.setItem("apnawork_applied_ids", JSON.stringify(Array.from(state.appliedJobIds)));
+
+    $("lookupPhone").value = state.workerProfile.phone;
+    closeModal("applyModal");
+    $("workerNote").value = "";
+    showToast(t(state.lang, "toastApplied"));
+    await loadJobs();
+  } catch (err) {
+    showToast(err.message);
+  }
+}
+
+/* -------------------- POST JOB FLOW -------------------- */
+
+async function handlePostJobSubmit(e) {
+  e.preventDefault();
+  if (state.user.role === "worker") {
+    showToast(t(state.lang, "workerCannotPostJob"));
+    openAuthModal("customer");
+    return;
+  }
+  const perks = Array.from(document.querySelectorAll('#postJobPerks input[type="checkbox"]:checked')).map(
+    (c) => c.value
+  );
+  const payload = {
+    trade: $("jobTrade").value,
+    title: $("jobTitle").value.trim(),
+    daily_wage: Number($("jobWage").value),
+    workers_needed: Number($("jobWorkersCount").value),
+    city: $("jobCity").value.trim(),
+    location: $("jobLocation").value.trim(),
+    shift_time: $("jobShift").value.trim(),
+    start_when: $("jobStartWhen").value,
+    payment_mode: $("jobPayment").value.trim(),
+    contractor_name: $("contractorName").value.trim(),
+    contractor_phone: $("contractorPhone").value.trim(),
+    description: $("jobDescription").value.trim(),
+    perks,
+  };
+
+  try {
+    const res = await apiFetch("/api/jobs", {
+      method: "POST",
+      body: JSON.stringify(payload),
+    });
+    if (!state.user.role && res.job) {
+      state.user = {
+        role: "customer",
+        name: res.job.contractor_name,
+        phone: res.job.contractor_phone,
+      };
+      localStorage.setItem("apnawork_user", JSON.stringify(state.user));
+      renderRoleBar();
+      renderWorkers();
+    }
+    e.target.reset();
+    $("jobWage").value = 800;
+    $("jobWorkersCount").value = 2;
+    $("jobShift").value = "8:00 AM - 5:00 PM";
+    $("jobPayment").value = "Daily Cash / UPI";
+    syncUserForms();
+    showToast(t(state.lang, "toastJobPosted"));
+    switchTab("find-work");
+    await loadJobs();
+  } catch (err) {
+    showToast(err.message);
+  }
+}
+
+/* -------------------- WORKERS DIRECTORY -------------------- */
+
+async function loadWorkers() {
+  const data = await apiFetch("/api/workers");
+  state.workers = data.workers || [];
+  renderWorkers();
+}
+
+function addDaysIso(days) {
+  const d = new Date();
+  d.setDate(d.getDate() + days);
+  const year = d.getFullYear();
+  const month = String(d.getMonth() + 1).padStart(2, "0");
+  const day = String(d.getDate()).padStart(2, "0");
+  return `${year}-${month}-${day}`;
+}
+
+function getPresetAvailabilityLabel(presetKey) {
+  if (presetKey === "tomorrow") return `${addDaysIso(1)} • 8:00 AM`;
+  if (presetKey === "in2days") return `${addDaysIso(2)} • 8:00 AM`;
+  if (presetKey === "nextweek") return `${addDaysIso(7)} • 8:00 AM`;
+  return `${addDaysIso(1)} • 8:00 AM`;
+}
+
+function renderWorkers() {
+  const grid = $("workersGrid");
+  const empty = $("workersEmpty");
+
+  const availableCount = state.workers.filter((w) => w.availability_status === "available").length;
+  const busyCount = state.workers.filter((w) => w.availability_status === "busy").length;
+  $("countWorkersAll").textContent = String(state.workers.length);
+  $("countWorkersAvailable").textContent = String(availableCount);
+  $("countWorkersBusy").textContent = String(busyCount);
+
+  const visibleWorkers = state.workers
+    .filter((w) => {
+      if (state.workerStatusFilter === "all") return true;
+      return w.availability_status === state.workerStatusFilter;
+    })
+    .sort((a, b) => {
+      const aOwn = state.user.role === "worker" && state.user.phone === a.phone ? 1 : 0;
+      const bOwn = state.user.role === "worker" && state.user.phone === b.phone ? 1 : 0;
+      return bOwn - aOwn;
+    });
+
+  if (!visibleWorkers.length) {
+    grid.innerHTML = "";
+    empty.classList.remove("hidden");
+    return;
+  }
+  empty.classList.add("hidden");
+
+  grid.innerHTML = visibleWorkers
+    .map((w) => {
+      const isBusy = w.availability_status === "busy";
+      const isOwnCard = state.user.role === "worker" && state.user.phone === w.phone;
+      const toggleBtnHtml = isOwnCard
+        ? isBusy
+          ? `<button type="button" class="btn btn-emerald btn-sm" data-go-online="${w.id}">${escapeHtml(t(state.lang, "btnGoOnline"))}</button>`
+          : `<button type="button" class="btn btn-outline btn-sm" data-set-busy="${w.id}">${escapeHtml(t(state.lang, "btnSetBusy"))}</button>`
+        : "";
+
+      return `
+      <article class="worker-card ${isBusy ? "is-busy" : ""}">
+        <div class="job-card-top">
+          <span class="job-trade-pill">
+            <span>${getTradeIcon(w.trade)}</span>
+            <span>${escapeHtml(getTradeLabel(state.lang, w.trade))}</span>
+          </span>
+          <span class="wage-badge">₹${w.expected_wage} ${escapeHtml(t(state.lang, "perDay"))}</span>
+        </div>
+
+        <div class="availability-banner ${isBusy ? "is-busy" : "is-available"}">
+          <span>
+            <span class="${isBusy ? "dot-busy" : "dot-live"}" aria-hidden="true"></span>
+            ${escapeHtml(t(state.lang, isBusy ? "statusBusy" : "statusAvailableNow"))}
+          </span>
+          ${toggleBtnHtml}
+        </div>
+
+        ${
+          isBusy && w.available_from
+            ? `<div class="busy-next-line">📅 ${escapeHtml(t(state.lang, "availableFromLabel"))}: <strong>${escapeHtml(w.available_from)}</strong></div>`
+            : ""
+        }
+
+        <h3 class="job-title">${escapeHtml(w.name)} ${isOwnCard ? `<span class="owner-badge">🪪 ${escapeHtml(t(state.lang, "yourCardBadge"))}</span>` : ""}</h3>
+        <div class="job-meta">
+          <div>📍 ${escapeHtml(w.area)}, ${escapeHtml(w.city)}</div>
+          <div>🧰 ${w.experience_years} ${escapeHtml(t(state.lang, "yearsExp"))} • 🗣️ ${escapeHtml(w.languages)}</div>
+        </div>
+        ${!isOwnCard ? `<div class="readonly-note">🔒 ${escapeHtml(t(state.lang, "readOnlyCustomerNote"))}</div>` : ""}
+        <div class="job-actions">
+          <a href="tel:${escapeHtml(w.phone)}" class="btn ${isBusy ? "btn-outline" : "btn-primary"}" style="flex:1;">
+            📞 ${escapeHtml(t(state.lang, isBusy ? "btnCallBookLater" : "btnCallContractor"))} (${escapeHtml(w.phone)})
+          </a>
+          ${
+            isOwnCard
+              ? `<button type="button" class="btn btn-danger-outline btn-sm" data-delete-worker="${w.id}">🗑️ ${escapeHtml(t(state.lang, "btnDelete"))}</button>`
+              : ""
+          }
+        </div>
+      </article>
+    `;
+    })
+    .join("");
+
+  grid.querySelectorAll("[data-go-online]").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      await updateWorkerAvailability(Number(btn.dataset.goOnline), "available", "");
+    });
+  });
+
+  grid.querySelectorAll("[data-set-busy]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      openBusyModal(Number(btn.dataset.setBusy));
+    });
+  });
+
+  grid.querySelectorAll("[data-delete-worker]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const id = Number(btn.dataset.deleteWorker);
+      const w = state.workers.find((item) => item.id === id);
+      if (!w) return;
+      openDeleteConfirm({
+        type: "worker",
+        id,
+        previewHtml: `<strong>${getTradeIcon(w.trade)} ${escapeHtml(w.name)}</strong><br /><span>₹${w.expected_wage} ${escapeHtml(t(state.lang, "perDay"))} • 📍 ${escapeHtml(w.area)}, ${escapeHtml(w.city)}</span>`,
+      });
+    });
+  });
+}
+
+function openBusyModal(workerId) {
+  const w = state.workers.find((item) => item.id === workerId);
+  if (!w) return;
+  $("busyWorkerId").value = workerId;
+  $("busyWorkerSummary").innerHTML = `<strong>${getTradeIcon(w.trade)} ${escapeHtml(w.name)}</strong> • ${escapeHtml(w.area)}, ${escapeHtml(w.city)}`;
+  const tomorrow = addDaysIso(1);
+  $("busyDate").value = tomorrow;
+  $("busyTime").value = "8:00 AM";
+  $("busyAvailableFrom").value = `${tomorrow} • 8:00 AM`;
+  $("busyModal").classList.remove("hidden");
+}
+
+async function updateWorkerAvailability(workerId, availabilityStatus, availableFrom) {
+  try {
+    await apiFetch(`/api/workers/${workerId}/availability`, {
+      method: "PATCH",
+      body: JSON.stringify({
+        availability_status: availabilityStatus,
+        available_from: availableFrom,
+      }),
+    });
+    showToast(t(state.lang, "toastAvailabilityUpdated"));
+    await loadWorkers();
+  } catch (err) {
+    showToast(err.message);
+  }
+}
+
+async function handleBusySubmit(e) {
+  e.preventDefault();
+  const workerId = Number($("busyWorkerId").value);
+  const availableFrom = $("busyAvailableFrom").value.trim();
+  if (!availableFrom) return;
+  closeModal("busyModal");
+  await updateWorkerAvailability(workerId, "busy", availableFrom);
+}
+
+async function handleRegisterWorkerSubmit(e) {
+  e.preventDefault();
+  const availabilityStatus = $("regAvailability").value;
+  const availableFrom = availabilityStatus === "busy" ? $("regAvailableFrom").value.trim() : "";
+  const payload = {
+    name: $("regName").value.trim(),
+    phone: $("regPhone").value.trim(),
+    trade: $("regTrade").value,
+    expected_wage: Number($("regWage").value),
+    experience_years: Number($("regExp").value || 2),
+    city: $("regCity").value.trim(),
+    area: $("regArea").value.trim(),
+    languages: $("regLangs").value.trim(),
+    availability_status: availabilityStatus,
+    available_from: availableFrom,
+  };
+
+  try {
+    const res = await apiFetch("/api/workers", {
+      method: "POST",
+      body: JSON.stringify(payload),
+    });
+    if (!state.user.role && res.worker) {
+      state.user = {
+        role: "worker",
+        name: res.worker.name,
+        phone: res.worker.phone,
+      };
+      localStorage.setItem("apnawork_user", JSON.stringify(state.user));
+      renderRoleBar();
+      renderJobs();
+      syncUserForms();
+    }
+    closeModal("workerModal");
+    e.target.reset();
+    $("regBusyFields").classList.add("hidden");
+    showToast(t(state.lang, "toastWorkerSaved"));
+    await loadWorkers();
+    switchTab("workers-list");
+  } catch (err) {
+    showToast(err.message);
+  }
+}
+
+/* -------------------- APPLICANTS & MY APPLICATIONS -------------------- */
+
+function getStatusBadge(status) {
+  const map = {
+    applied: ["statusApplied", "status-applied"],
+    hired: ["statusHired", "status-hired"],
+    completed: ["statusCompleted", "status-completed"],
+    declined: ["statusDeclined", "status-declined"],
+  };
+  const [key, cls] = map[status] || ["statusApplied", "status-applied"];
+  return `<span class="status-pill ${cls}">${escapeHtml(t(state.lang, key))}</span>`;
+}
+
+async function openApplicantsModal(jobId) {
+  const modal = $("applicantsModal");
+  modal.classList.remove("hidden");
+  await refreshApplicantsModal(jobId);
+}
+
+async function refreshApplicantsModal(jobId) {
+  const list = $("applicantsList");
+  const data = await apiFetch(`/api/applications?job_id=${jobId}`);
+  const apps = data.applications || [];
+  const job = state.jobs.find((j) => j.id === jobId);
+  const isJobOwner = state.user.role === "customer" && job && state.user.phone === job.contractor_phone;
+
+  if (!apps.length) {
+    list.innerHTML = `<p class="modal-subtitle">${escapeHtml(t(state.lang, "noApplicantsYet"))}</p>`;
+    return;
+  }
+
+  list.innerHTML = apps
+    .map((a) => {
+      const isAppOwner = state.user.role === "worker" && state.user.phone === a.worker_phone;
+      return `
+      <div class="app-card">
+        <div>
+          <strong>${escapeHtml(a.worker_name)}</strong> • ${getTradeIcon(a.worker_skill)} ${escapeHtml(getTradeLabel(state.lang, a.worker_skill))} (${a.experience_years} ${escapeHtml(t(state.lang, "yearsExp"))})<br />
+          <small>📞 ${escapeHtml(a.worker_phone)} ${a.note ? `• "${escapeHtml(a.note)}"` : ""}</small>
+        </div>
+        <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+          ${getStatusBadge(a.status)}
+          ${
+            isJobOwner && a.status === "applied"
+              ? `<button type="button" class="btn btn-emerald btn-sm" data-hire-app="${a.id}" data-job-id="${jobId}">${escapeHtml(t(state.lang, "btnHireWorker"))}</button>`
+              : ""
+          }
+          ${
+            isJobOwner && a.status === "hired"
+              ? `<button type="button" class="btn btn-primary btn-sm" data-done-app="${a.id}" data-job-id="${jobId}">${escapeHtml(t(state.lang, "btnMarkDone"))}</button>`
+              : ""
+          }
+          <a href="tel:${escapeHtml(a.worker_phone)}" class="btn btn-outline btn-sm">📞</a>
+          ${
+            isAppOwner
+              ? `<button type="button" class="btn btn-danger-outline btn-sm" data-delete-app="${a.id}" data-job-id="${jobId}">🗑️</button>`
+              : ""
+          }
+        </div>
+      </div>
+    `;
+    })
+    .join("");
+
+  list.querySelectorAll("[data-hire-app]").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      await updateApplicationStatus(Number(btn.dataset.hireApp), "hired", Number(btn.dataset.jobId));
+    });
+  });
+
+  list.querySelectorAll("[data-done-app]").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      await updateApplicationStatus(Number(btn.dataset.doneApp), "completed", Number(btn.dataset.jobId));
+    });
+  });
+
+  list.querySelectorAll("[data-delete-app]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const id = Number(btn.dataset.deleteApp);
+      const jobIdNum = Number(btn.dataset.jobId);
+      const app = apps.find((item) => item.id === id);
+      if (!app) return;
+      openDeleteConfirm({
+        type: "application",
+        id,
+        jobId: jobIdNum,
+        previewHtml: `<strong>${escapeHtml(app.worker_name)}</strong> (${escapeHtml(app.worker_phone)})`,
+      });
+    });
+  });
+}
+
+async function updateApplicationStatus(appId, status, jobId) {
+  await apiFetch(`/api/applications/${appId}`, {
+    method: "PATCH",
+    body: JSON.stringify({ status }),
+  });
+  showToast(t(state.lang, "toastHired"));
+  await refreshApplicantsModal(jobId);
+  if (state.workerProfile.phone) {
+    await lookupMyApplications(state.workerProfile.phone);
+  }
+}
+
+async function lookupMyApplications(phone) {
+  const clean = phone.replace(/\D/g, "").slice(-10);
+  if (clean.length < 10) {
+    state.myApplications = [];
+    renderMyApplications();
+    return;
+  }
+  const data = await apiFetch(`/api/applications?phone=${encodeURIComponent(clean)}`);
+  state.myApplications = data.applications || [];
+  renderMyApplications();
+}
+
+function renderMyApplications() {
+  const list = $("myAppsList");
+  if (!state.myApplications.length) {
+    list.innerHTML = `<p class="modal-subtitle">${escapeHtml(t(state.lang, "noAppsYet"))}</p>`;
+    return;
+  }
+
+  list.innerHTML = state.myApplications
+    .map((a) => {
+      const isAppOwner = state.user.role === "worker" && state.user.phone === a.worker_phone;
+      return `
+      <div class="app-card">
+        <div>
+          <strong>${getTradeIcon(a.trade)} ${escapeHtml(state.lang === "hi" && a.title_hi ? a.title_hi : a.title_en)}</strong><br />
+          <small>📍 ${escapeHtml(a.location)}, ${escapeHtml(a.city)} • 💵 ₹${a.daily_wage} ${escapeHtml(t(state.lang, "perDay"))} • 👤 ${escapeHtml(a.contractor_name)} (${escapeHtml(a.contractor_phone)})</small>
+        </div>
+        <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+          ${getStatusBadge(a.status)}
+          <a href="tel:${escapeHtml(a.contractor_phone)}" class="btn btn-outline btn-sm">📞 ${escapeHtml(t(state.lang, "btnCallContractor"))}</a>
+          ${
+            isAppOwner
+              ? `<button type="button" class="btn btn-danger-outline btn-sm" data-delete-my-app="${a.id}" data-job-id="${a.job_id}">🗑️ ${escapeHtml(t(state.lang, "btnDelete"))}</button>`
+              : ""
+          }
+        </div>
+      </div>
+    `;
+    })
+    .join("");
+
+  list.querySelectorAll("[data-delete-my-app]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const id = Number(btn.dataset.deleteMyApp);
+      const jobIdNum = Number(btn.dataset.jobId);
+      const app = state.myApplications.find((item) => item.id === id);
+      if (!app) return;
+      openDeleteConfirm({
+        type: "application",
+        id,
+        jobId: jobIdNum,
+        previewHtml: `<strong>${getTradeIcon(app.trade)} ${escapeHtml(state.lang === "hi" && app.title_hi ? app.title_hi : app.title_en)}</strong><br /><span>₹${app.daily_wage} ${escapeHtml(t(state.lang, "perDay"))}</span>`,
+      });
+    });
+  });
+}
+
+/* -------------------- OWNER DELETE FLOW -------------------- */
+
+function openDeleteConfirm({ type, id, jobId = null, previewHtml }) {
+  state.pendingDelete = { type, id, jobId };
+  const msgKey =
+    type === "job"
+      ? "confirmDeleteJob"
+      : type === "worker"
+      ? "confirmDeleteWorker"
+      : "confirmDeleteApp";
+  $("confirmDeleteMessage").textContent = t(state.lang, msgKey);
+  $("confirmDeletePreview").innerHTML = previewHtml;
+  $("confirmDeleteModal").classList.remove("hidden");
+}
+
+async function executePendingDelete() {
+  if (!state.pendingDelete) return;
+  const { type, id, jobId } = state.pendingDelete;
+  const endpointMap = {
+    job: `/api/jobs/${id}`,
+    worker: `/api/workers/${id}`,
+    application: `/api/applications/${id}`,
+  };
+  try {
+    await apiFetch(endpointMap[type], { method: "DELETE" });
+    closeModal("confirmDeleteModal");
+    state.pendingDelete = null;
+    showToast(t(state.lang, "toastDeleted"));
+
+    if (type === "job") {
+      state.appliedJobIds.delete(id);
+      localStorage.setItem("apnawork_applied_ids", JSON.stringify(Array.from(state.appliedJobIds)));
+      await loadJobs();
+    } else if (type === "worker") {
+      await loadWorkers();
+    } else if (type === "application") {
+      if (jobId) {
+        state.appliedJobIds.delete(jobId);
+        localStorage.setItem("apnawork_applied_ids", JSON.stringify(Array.from(state.appliedJobIds)));
+      }
+      await loadJobs();
+      if (!$("applicantsModal").classList.contains("hidden") && jobId) {
+        await refreshApplicantsModal(jobId);
+      }
+      if ($("lookupPhone").value.trim()) {
+        await lookupMyApplications($("lookupPhone").value.trim());
+      }
+    }
+  } catch (err) {
+    showToast(err.message);
+  }
+}
+
+/* -------------------- NAVIGATION & INIT -------------------- */
+
+function switchTab(tabName) {
+  state.activeTab = tabName;
+  document.querySelectorAll(".tab-btn").forEach((btn) => {
+    const active = btn.dataset.tab === tabName;
+    btn.classList.toggle("active", active);
+    btn.setAttribute("aria-selected", active ? "true" : "false");
+  });
+  document.querySelectorAll(".tab-panel").forEach((panel) => {
+    panel.classList.toggle("hidden", panel.id !== `tab-${tabName}`);
+  });
+
+  if (tabName === "workers-list") {
+    loadWorkers();
+  } else if (tabName === "my-work" && $("lookupPhone").value.trim()) {
+    lookupMyApplications($("lookupPhone").value.trim());
+  }
+}
+
+function bindEvents() {
+  document.querySelectorAll(".tab-btn").forEach((btn) => {
+    btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+  });
+
+  $("btnAuthTop").addEventListener("click", () => openAuthModal(state.user.role || "worker"));
+
+  document.querySelectorAll("[data-role-card]").forEach((card) => {
+    card.addEventListener("click", () => selectAuthRoleCard(card.dataset.roleCard));
+  });
+
+  $("btnPostJobTop").addEventListener("click", () => {
+    if (state.user.role === "worker") {
+      showToast(t(state.lang, "workerCannotPostJob"));
+      openAuthModal("customer");
+      return;
+    }
+    switchTab("hire-workers");
+  });
+
+  const openWorkerRegisterOrPrompt = () => {
+    if (state.user.role === "customer") {
+      showToast(t(state.lang, "customerCannotCreateCard"));
+      openAuthModal("worker");
+      return;
+    }
+    if (state.user.role === "worker") {
+      $("regName").value = state.user.name;
+      $("regPhone").value = state.user.phone;
+    }
+    $("workerModal").classList.remove("hidden");
+  };
+
+  $("btnRegisterTop").addEventListener("click", openWorkerRegisterOrPrompt);
+  $("btnOpenWorkerModal").addEventListener("click", openWorkerRegisterOrPrompt);
+
+  $("btnSpeakHero").addEventListener("click", () => {
+    speakText(t(state.lang, "heroSpeakText"), "hero");
+  });
+
+  $("searchInput").addEventListener("input", (e) => {
+    state.filters.q = e.target.value;
+    clearTimeout(bindEvents._searchTimer);
+    bindEvents._searchTimer = setTimeout(loadJobs, 180);
+  });
+
+  $("cityFilter").addEventListener("change", (e) => {
+    state.filters.city = e.target.value;
+    loadJobs();
+  });
+
+  $("wageFilters")
+    .querySelectorAll(".chip")
+    .forEach((chip) => {
+      chip.addEventListener("click", () => {
+        $("wageFilters").querySelectorAll(".chip").forEach((c) => c.classList.remove("active"));
+        chip.classList.add("active");
+        state.filters.minWage = chip.dataset.min;
+        state.filters.maxWage = chip.dataset.max;
+        loadJobs();
+      });
+    });
+
+  $("btnResetFilters").addEventListener("click", () => {
+    state.filters = { trade: "all", city: "all", minWage: "", maxWage: "", q: "" };
+    $("searchInput").value = "";
+    $("cityFilter").value = "all";
+    $("wageFilters").querySelectorAll(".chip").forEach((c, idx) => c.classList.toggle("active", idx === 0));
+    renderTradeChips();
+    loadJobs();
+  });
+
+  document.querySelectorAll("#postJobForm .preset-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      $("jobWage").value = btn.dataset.wage;
+    });
+  });
+
+  $("workerStatusFilters")
+    .querySelectorAll(".chip")
+    .forEach((chip) => {
+      chip.addEventListener("click", () => {
+        $("workerStatusFilters").querySelectorAll(".chip").forEach((c) => c.classList.remove("active"));
+        chip.classList.add("active");
+        state.workerStatusFilter = chip.dataset.workerStatus;
+        renderWorkers();
+      });
+    });
+
+  $("regAvailability").addEventListener("change", (e) => {
+    const isBusy = e.target.value === "busy";
+    $("regBusyFields").classList.toggle("hidden", !isBusy);
+    if (isBusy && !$("regAvailableFrom").value.trim()) {
+      const tomorrow = addDaysIso(1);
+      $("regBusyDate").value = tomorrow;
+      $("regAvailableFrom").value = `${tomorrow} • ${$("regBusyTime").value}`;
+    }
+  });
+
+  document.querySelectorAll("[data-reg-preset]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      $("regAvailableFrom").value = getPresetAvailabilityLabel(btn.dataset.regPreset);
+    });
+  });
+
+  const syncRegBusyInput = () => {
+    if ($("regBusyDate").value) {
+      $("regAvailableFrom").value = `${$("regBusyDate").value} • ${$("regBusyTime").value}`;
+    }
+  };
+  $("regBusyDate").addEventListener("change", syncRegBusyInput);
+  $("regBusyTime").addEventListener("change", syncRegBusyInput);
+
+  document.querySelectorAll("[data-busy-preset]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      $("busyAvailableFrom").value = getPresetAvailabilityLabel(btn.dataset.busyPreset);
+    });
+  });
+
+  const syncModalBusyInput = () => {
+    if ($("busyDate").value) {
+      $("busyAvailableFrom").value = `${$("busyDate").value} • ${$("busyTime").value}`;
+    }
+  };
+  $("busyDate").addEventListener("change", syncModalBusyInput);
+  $("busyTime").addEventListener("change", syncModalBusyInput);
+
+  document.querySelectorAll("[data-close-modal]").forEach((el) => {
+    el.addEventListener("click", () => closeModal(el.dataset.closeModal));
+  });
+
+  $("authForm").addEventListener("submit", handleAuthSubmit);
+  $("applyForm").addEventListener("submit", handleApplySubmit);
+  $("postJobForm").addEventListener("submit", handlePostJobSubmit);
+  $("registerWorkerForm").addEventListener("submit", handleRegisterWorkerSubmit);
+  $("busyForm").addEventListener("submit", handleBusySubmit);
+  $("btnConfirmDelete").addEventListener("click", executePendingDelete);
+
+  $("lookupAppsForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    lookupMyApplications($("lookupPhone").value.trim());
+  });
+}
+
+async function init() {
+  renderLanguagePills();
+  applyStaticTranslations();
+  renderRoleBar();
+  syncUserForms();
+  renderTradeChips();
+  populateSelects();
+  bindEvents();
+
+  if (state.workerProfile.phone && !state.user.role) {
+    $("lookupPhone").value = state.workerProfile.phone;
+    lookupMyApplications(state.workerProfile.phone);
+  }
+
+  await Promise.all([loadJobs(), loadWorkers()]);
+}
+
+init();
+
+</script>
+</body>
+</html>
